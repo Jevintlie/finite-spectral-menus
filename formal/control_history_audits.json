@@ -1,0 +1,314 @@
+[
+  {
+    "archive": "band-pivot-control-0",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "ad704e8a61cb6c6ccbf897cb3c11bf6364638c4806b1cc6d0c5a8a94c9c4dd93",
+    "modules": 12,
+    "kernel_theorems": 24,
+    "kernel_declarations": 72,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-1",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "b527d02ed82a1ad280a72554281dd39c46b90bc210ca92a02e3163957d7ec125",
+    "modules": 12,
+    "kernel_theorems": 24,
+    "kernel_declarations": 72,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-2",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "d54de421f6070064539ca8346a22ed2b1f96127ea94179e1a4f1149c3a6412dd",
+    "modules": 12,
+    "kernel_theorems": 24,
+    "kernel_declarations": 72,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-3",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "05a5f298e89b4a4ece15ac7224eaf967d10668facbf037f395bc68725352661c",
+    "modules": 12,
+    "kernel_theorems": 24,
+    "kernel_declarations": 72,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-4",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "3475bbc761afff42ac4e5d4f71812979a51ec1c65bc5e38af61ba1dd1c0c2802",
+    "modules": 12,
+    "kernel_theorems": 72,
+    "kernel_declarations": 144,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-5",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "23dc791a43cee5c0304dd0c728745723ffc968207a5de954a32dd90ad6211306",
+    "modules": 12,
+    "kernel_theorems": 72,
+    "kernel_declarations": 144,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-6",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "a9f16da5bef65d34c970e53f4074c9d65690ce3c73c6645f182bab8d77bb482b",
+    "modules": 12,
+    "kernel_theorems": 72,
+    "kernel_declarations": 144,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-7",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "9485398869b8cae821baf741744260f0e94cd1d2d3d1e4d361cc7222fed980ba",
+    "modules": 12,
+    "kernel_theorems": 72,
+    "kernel_declarations": 144,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-8",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "6e824ce83fa510e5f10ffc953efd213812195be91860d207af82f7531f98b4a1",
+    "modules": 12,
+    "kernel_theorems": 96,
+    "kernel_declarations": 228,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-9",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "a616400fe287b9ccae3081f919bb989ba2234743437b6961efba3a6f0c8dc933",
+    "modules": 12,
+    "kernel_theorems": 96,
+    "kernel_declarations": 228,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-10",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "2b6317c659885d11336d1f97722fcb5ea507e0d845ab6f521b109542a0a1a241",
+    "modules": 12,
+    "kernel_theorems": 96,
+    "kernel_declarations": 228,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-11",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "50a68bbe6e0d8527d6f9746eac841c8fa3971983299c93eb77876f1710fffd65",
+    "modules": 12,
+    "kernel_theorems": 96,
+    "kernel_declarations": 228,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-12",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "19410f06a31c656645f6cb66adfb80d2304453aca5a7c540c3cb17737975fab6",
+    "modules": 12,
+    "kernel_theorems": 120,
+    "kernel_declarations": 720,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-13",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "a0ad0bcf82ad18eeaf017406630cae197162828df2bc416fbba8f989bf0400f8",
+    "modules": 12,
+    "kernel_theorems": 120,
+    "kernel_declarations": 708,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-14",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "88b98425ad4709ea981be0f38370fc9db53af5f3d87ac149ea58f40fe61ec2a2",
+    "modules": 12,
+    "kernel_theorems": 120,
+    "kernel_declarations": 726,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-15",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "b8cfa4e82ac9709942c17442d446d0a5c67e101a1c00356c525b19fa04433c53",
+    "modules": 12,
+    "kernel_theorems": 120,
+    "kernel_declarations": 726,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-16",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "5ad05f70a239fa7cf0777977e66d88d0054e7e33a0f52271ea73edd1103bac93",
+    "modules": 12,
+    "kernel_theorems": 156,
+    "kernel_declarations": 2142,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-17",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "6c6342564d3524b31acf16c447220475aba9aba3eeddcaa24680ec2c94386630",
+    "modules": 12,
+    "kernel_theorems": 156,
+    "kernel_declarations": 2184,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-18",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "af36d37b3f7ae5d3d3782b439a6f4d663055a9a19ed5c7a0a9abb3080677ab31",
+    "modules": 12,
+    "kernel_theorems": 156,
+    "kernel_declarations": 2154,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-19",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "d4cf74b8a146e8d8a31fe8a14ce6f2207fd2d755ee5a2cdf5d615d9131b6df47",
+    "modules": 12,
+    "kernel_theorems": 156,
+    "kernel_declarations": 2172,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-20",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "2f1b75509519c705227d33733ac6c9a7c24f854411af1e1e48ccdcc9683666fe",
+    "modules": 12,
+    "kernel_theorems": 192,
+    "kernel_declarations": 7796,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-21",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "305123d26955ea0370a521ba84b7f5d64a427043de56d9b0def2382b4e665324",
+    "modules": 12,
+    "kernel_theorems": 192,
+    "kernel_declarations": 7800,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-22",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "1a9b68d57f4d14c7318af56329855a94b631644cfa41e5305d946bf8b535abb6",
+    "modules": 12,
+    "kernel_theorems": 192,
+    "kernel_declarations": 7522,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "band-pivot-control-23",
+    "archive_sha256": "e51a2f1e1bc222b3557db680779734aacef331aa288072c5248abc67b50f60ff",
+    "proof_sources_sha256": "9fca0f5331a70b984f93d44cefbdf48e3a50498b0c07eed4cde649f400a6b1d5",
+    "modules": 12,
+    "kernel_theorems": 192,
+    "kernel_declarations": 7732,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  }
+]

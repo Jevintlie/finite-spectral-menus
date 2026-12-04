@@ -1,0 +1,165 @@
+[
+  {
+    "archive": "grid_n128_r8_s2_seed6400_sparse.npz",
+    "archive_sha256": "0404380aceb0304c6ad9bf9194a9f57140acc41ec21c4b5ee91db2f733518afc",
+    "proof_sources_sha256": "60184f4842e089c54ce0f0b6d767b9533f98a66b0fde26b5cf1ce9d1b3f02668",
+    "modules": 162,
+    "kernel_theorems": 19629,
+    "kernel_declarations": 30764,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "proof_format": "chunked"
+  },
+  {
+    "archive": "grid_n128_r8_s2_seed6401_sparse.npz",
+    "archive_sha256": "422b8fbc6ec67bc158c99b38209c084e2b944e0d5e2c44ad8c583e51034c5398",
+    "proof_sources_sha256": "64ad92407b185c61d7c43a7693bd8182707659e42231bdb063ff9693552875ea",
+    "modules": 97,
+    "kernel_theorems": 21986,
+    "kernel_declarations": 26721,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "grid_n256_r2_s2_seed6400_sparse.npz",
+    "archive_sha256": "5125fa306062f8b1a0fe103dff876705eccbe62add6d1b79a50133ba42a1fd6c",
+    "proof_sources_sha256": "5698db1d1511bf614212fbc07617de58b6523593243a5c7cd58032f105164d4b",
+    "modules": 117,
+    "kernel_theorems": 9391,
+    "kernel_declarations": 16047,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "proof_format": "chunked"
+  },
+  {
+    "archive": "grid_n256_r2_s2_seed6401_sparse.npz",
+    "archive_sha256": "4089825183887a54d29f01146062a451cab32541b29fb2665214f92415b3164d",
+    "proof_sources_sha256": "ac3e0b52ef263c9da153e09e9f51b9a2b1dcd21435c9c5e7401c24375450a9c9",
+    "modules": 117,
+    "kernel_theorems": 9391,
+    "kernel_declarations": 16047,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "proof_format": "chunked"
+  },
+  {
+    "archive": "grid_n256_r8_s2_seed6400_sparse.npz",
+    "archive_sha256": "da5a7691cf19d97696eb7e23fedb92c8a741b2db4d065f08946e582cc18481a8",
+    "proof_sources_sha256": "92e94dc687ecf1e69624f04c7f9989a645d82af4bc2d5735ef6a951239a74674",
+    "modules": 97,
+    "kernel_theorems": 17347,
+    "kernel_declarations": 38213,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "grid_n256_r8_s2_seed6401_sparse.npz",
+    "archive_sha256": "0df0ab76bc503f4bb4b4a2220ad2df2cbb31a5febf7171d771705f4cdfd26690",
+    "proof_sources_sha256": "acb9918fdcda302834fc821119a446c6351088cf0b5e7173c84a069c9d4ef706",
+    "modules": 97,
+    "kernel_theorems": 17346,
+    "kernel_declarations": 38212,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "grid_n512_r2_s2_seed6400_sparse.npz",
+    "archive_sha256": "e737e5bc46b10b8fe8fc6bf21dfa7ba66fae0638f62da6189aa6a8ff5a0874af",
+    "proof_sources_sha256": "575ceadceec53b5ecb37ac24aa9e8e1db8de01b44b3e80b50ad47449b640892b",
+    "modules": 147,
+    "kernel_theorems": 18349,
+    "kernel_declarations": 31064,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "proof_format": "chunked"
+  },
+  {
+    "archive": "grid_n512_r2_s2_seed6401_sparse.npz",
+    "archive_sha256": "aeefdbfab048267b5dc1d0ed3083fec7608c47d7b1afe7471d07fdacbcaff66e",
+    "proof_sources_sha256": "1b4a63af71924e793be9dd515fc22227772daa2622fae5d2536df020513d0769",
+    "modules": 37,
+    "kernel_theorems": 10064,
+    "kernel_declarations": 22779,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "grid_n512_r8_s2_seed6400_sparse.npz",
+    "archive_sha256": "bb5e22b8123ea902cbc0919a291052d35ea7632be00ef4432a2e6742171e0e03",
+    "proof_sources_sha256": "feec0d661909ce42b15bd178bfec7a8fb199e0f5bdfa614fd75d7590eacdab14",
+    "modules": 97,
+    "kernel_theorems": 33659,
+    "kernel_declarations": 73724,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  {
+    "archive": "grid_n512_r8_s2_seed6401_sparse.npz",
+    "archive_sha256": "813975c803a30657651ff79c1e02bea96da6b7ab1fbf5b36e85fa65382e67cf0",
+    "proof_sources_sha256": "309bf636e86133f54a572c06f4416079dbf6521095180d45ae03b2438616ed8e",
+    "modules": 1912,
+    "kernel_theorems": 171312,
+    "kernel_declarations": 211377,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "proof_format": "bounded"
+  },
+  {
+    "archive": "grid_n1024_r2_s2_seed6500_sparse.npz",
+    "archive_sha256": "bad74521665b6cdb54ff30ce390aff424ce89b874a5cd19bb36e5dc862a99893",
+    "proof_sources_sha256": "e92f5a9933bc4e8874690e6195fc9c73af769a4ef23405b3325a11c95430f7c6",
+    "modules": 1227,
+    "kernel_theorems": 82350,
+    "kernel_declarations": 107073,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "proof_format": "bounded"
+  },
+  {
+    "archive": "grid_n4096_r2_s2_seed6500_sparse.npz",
+    "archive_sha256": "c95a2e11a6b2656556d6c5d8480a92246a93a524d695a8434fe5a08ac7a87557",
+    "proof_sources_sha256": "08853cd1d4ab155f917c9d473bd7cb883b967b7c8aa02744c7a98f7188109dec",
+    "modules": 5707,
+    "kernel_theorems": 328108,
+    "kernel_declarations": 423115,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "proof_format": "small-counts"
+  }
+]

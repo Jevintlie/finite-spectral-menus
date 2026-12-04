@@ -1,0 +1,529 @@
+import LongPathData
+
+namespace SpectralMenus.LongPathSplitSite0Lo1
+open PivotBox SturmCheck LongPathData StreamSturm
+set_option maxRecDepth 20000
+set_option maxHeartbeats 0
+def rows := rowAt task cost0 67108864 48921289 (-19801809485734015603310592)
+theorem row0 : state rows 0=some (⟨27352572766407069274498240,27352572766407069274498240,0⟩:PivotBox.Box) := by decide
+theorem row16 : state rows 16=some (⟨17504607897087609607126155,17504607897087609607126156,0⟩:PivotBox.Box) :=
+  (state_advance rows 0 _ row0 16).trans (by decide)
+theorem row32 : state rows 32=some (⟨21845092023042470625949680,21845092023042470625949681,0⟩:PivotBox.Box) :=
+  (state_advance rows 16 _ row16 16).trans (by decide)
+theorem row48 : state rows 48=some (⟨14356916807666785487056093,14356916807666785487056095,0⟩:PivotBox.Box) :=
+  (state_advance rows 32 _ row32 16).trans (by decide)
+theorem row64 : state rows 64=some (⟨24334621338812110604145263,24334621338812110604145264,0⟩:PivotBox.Box) :=
+  (state_advance rows 48 _ row48 16).trans (by decide)
+theorem row80 : state rows 80=some (⟨20925867370533022338029289,20925867370533022338029290,0⟩:PivotBox.Box) :=
+  (state_advance rows 64 _ row64 16).trans (by decide)
+theorem row96 : state rows 96=some (⟨9649676221402632681474762,9649676221402632681474763,0⟩:PivotBox.Box) :=
+  (state_advance rows 80 _ row80 16).trans (by decide)
+theorem row112 : state rows 112=some (⟨14287776868500923099967836,14287776868500923099967837,0⟩:PivotBox.Box) :=
+  (state_advance rows 96 _ row96 16).trans (by decide)
+theorem row128 : state rows 128=some (⟨14758561921585707817212098,14758561921585707817212099,0⟩:PivotBox.Box) :=
+  (state_advance rows 112 _ row112 16).trans (by decide)
+theorem row144 : state rows 144=some (⟨16853896813731566736029712,16853896813731566736029713,0⟩:PivotBox.Box) :=
+  (state_advance rows 128 _ row128 16).trans (by decide)
+theorem row160 : state rows 160=some (⟨3090599085945593934539095,3090599085945593934539096,0⟩:PivotBox.Box) :=
+  (state_advance rows 144 _ row144 16).trans (by decide)
+theorem row176 : state rows 176=some (⟨9453543728865235646175386,9453543728865235646175387,0⟩:PivotBox.Box) :=
+  (state_advance rows 160 _ row160 16).trans (by decide)
+theorem row192 : state rows 192=some (⟨8370706493266482185117377,8370706493266482185117378,0⟩:PivotBox.Box) :=
+  (state_advance rows 176 _ row176 16).trans (by decide)
+theorem row208 : state rows 208=some (⟨15429914924452393731002209,15429914924452393731002210,0⟩:PivotBox.Box) :=
+  (state_advance rows 192 _ row192 16).trans (by decide)
+theorem row224 : state rows 224=some (⟨15556722829162360777033758,15556722829162360777033759,0⟩:PivotBox.Box) :=
+  (state_advance rows 208 _ row208 16).trans (by decide)
+theorem row240 : state rows 240=some (⟨11831169193991866293023668,11831169193991866293023669,0⟩:PivotBox.Box) :=
+  (state_advance rows 224 _ row224 16).trans (by decide)
+theorem row256 : state rows 256=some (⟨6368632623359466297661526,6368632623359466297661527,0⟩:PivotBox.Box) :=
+  (state_advance rows 240 _ row240 16).trans (by decide)
+theorem row272 : state rows 272=some (⟨4499941061925948303470373,4499941061925948303470374,0⟩:PivotBox.Box) :=
+  (state_advance rows 256 _ row256 16).trans (by decide)
+theorem row288 : state rows 288=some (⟨13775523717566260776642186,13775523717566260776642187,0⟩:PivotBox.Box) :=
+  (state_advance rows 272 _ row272 16).trans (by decide)
+theorem row304 : state rows 304=some (⟨16631094241462157675146002,16631094241462157675146003,0⟩:PivotBox.Box) :=
+  (state_advance rows 288 _ row288 16).trans (by decide)
+theorem row320 : state rows 320=some (⟨17509133511761531431077085,17509133511761531431077086,0⟩:PivotBox.Box) :=
+  (state_advance rows 304 _ row304 16).trans (by decide)
+theorem row336 : state rows 336=some (⟨9012074204645988851929892,9012074204645988851929893,0⟩:PivotBox.Box) :=
+  (state_advance rows 320 _ row320 16).trans (by decide)
+theorem row352 : state rows 352=some (⟨21363440707314524107821193,21363440707314524107821194,0⟩:PivotBox.Box) :=
+  (state_advance rows 336 _ row336 16).trans (by decide)
+theorem row368 : state rows 368=some (⟨6174002238329166812723515,6174002238329166812723516,0⟩:PivotBox.Box) :=
+  (state_advance rows 352 _ row352 16).trans (by decide)
+theorem row384 : state rows 384=some (⟨21454522689440852728947309,21454522689440852728947310,0⟩:PivotBox.Box) :=
+  (state_advance rows 368 _ row368 16).trans (by decide)
+theorem row400 : state rows 400=some (⟨18802985149270532306049357,18802985149270532306049358,0⟩:PivotBox.Box) :=
+  (state_advance rows 384 _ row384 16).trans (by decide)
+theorem row416 : state rows 416=some (⟨16687133162589568165097770,16687133162589568165097771,0⟩:PivotBox.Box) :=
+  (state_advance rows 400 _ row400 16).trans (by decide)
+theorem row432 : state rows 432=some (⟨8401386134090286649958077,8401386134090286649958078,0⟩:PivotBox.Box) :=
+  (state_advance rows 416 _ row416 16).trans (by decide)
+theorem row448 : state rows 448=some (⟨24739804821225779106316624,24739804821225779106316625,0⟩:PivotBox.Box) :=
+  (state_advance rows 432 _ row432 16).trans (by decide)
+theorem row464 : state rows 464=some (⟨20654998376308922292515977,20654998376308922292515978,0⟩:PivotBox.Box) :=
+  (state_advance rows 448 _ row448 16).trans (by decide)
+theorem row480 : state rows 480=some (⟨17799135710119634940520351,17799135710119634940520352,0⟩:PivotBox.Box) :=
+  (state_advance rows 464 _ row464 16).trans (by decide)
+theorem row496 : state rows 496=some (⟨12725988199052786597032450,12725988199052786597032451,0⟩:PivotBox.Box) :=
+  (state_advance rows 480 _ row480 16).trans (by decide)
+theorem row512 : state rows 512=some (⟨12258702983082954598516529,12258702983082954598516530,0⟩:PivotBox.Box) :=
+  (state_advance rows 496 _ row496 16).trans (by decide)
+theorem row528 : state rows 528=some (⟨13058083788958704360913261,13058083788958704360913262,0⟩:PivotBox.Box) :=
+  (state_advance rows 512 _ row512 16).trans (by decide)
+theorem row544 : state rows 544=some (⟨12867968539590498167600955,12867968539590498167600956,0⟩:PivotBox.Box) :=
+  (state_advance rows 528 _ row528 16).trans (by decide)
+theorem row560 : state rows 560=some (⟨17543998568379363053127158,17543998568379363053127159,0⟩:PivotBox.Box) :=
+  (state_advance rows 544 _ row544 16).trans (by decide)
+theorem row576 : state rows 576=some (⟨21604482897002708116094596,21604482897002708116094597,0⟩:PivotBox.Box) :=
+  (state_advance rows 560 _ row560 16).trans (by decide)
+theorem row592 : state rows 592=some (⟨6286276405138030570572505,6286276405138030570572506,0⟩:PivotBox.Box) :=
+  (state_advance rows 576 _ row576 16).trans (by decide)
+theorem row608 : state rows 608=some (⟨22792539999656366834357139,22792539999656366834357140,0⟩:PivotBox.Box) :=
+  (state_advance rows 592 _ row592 16).trans (by decide)
+theorem row624 : state rows 624=some (⟨18673691139264758634194413,18673691139264758634194414,0⟩:PivotBox.Box) :=
+  (state_advance rows 608 _ row608 16).trans (by decide)
+theorem row640 : state rows 640=some (⟨11291491084990297923800444,11291491084990297923800445,0⟩:PivotBox.Box) :=
+  (state_advance rows 624 _ row624 16).trans (by decide)
+theorem row656 : state rows 656=some (⟨10514878023075042791007263,10514878023075042791007264,0⟩:PivotBox.Box) :=
+  (state_advance rows 640 _ row640 16).trans (by decide)
+theorem row672 : state rows 672=some (⟨15666836144655013090828863,15666836144655013090828864,0⟩:PivotBox.Box) :=
+  (state_advance rows 656 _ row656 16).trans (by decide)
+theorem row688 : state rows 688=some (⟨18668001922288117351557980,18668001922288117351557981,0⟩:PivotBox.Box) :=
+  (state_advance rows 672 _ row672 16).trans (by decide)
+theorem row704 : state rows 704=some (⟨12325836973205507013477453,12325836973205507013477454,0⟩:PivotBox.Box) :=
+  (state_advance rows 688 _ row688 16).trans (by decide)
+theorem row720 : state rows 720=some (⟨13223916876158894226697292,13223916876158894226697293,0⟩:PivotBox.Box) :=
+  (state_advance rows 704 _ row704 16).trans (by decide)
+theorem row736 : state rows 736=some (⟨10776102169715936408263987,10776102169715936408263988,0⟩:PivotBox.Box) :=
+  (state_advance rows 720 _ row720 16).trans (by decide)
+theorem row752 : state rows 752=some (⟨3826722677788163716721534,3826722677788163716721535,0⟩:PivotBox.Box) :=
+  (state_advance rows 736 _ row736 16).trans (by decide)
+theorem row768 : state rows 768=some (⟨24464933468115250713696437,24464933468115250713696438,0⟩:PivotBox.Box) :=
+  (state_advance rows 752 _ row752 16).trans (by decide)
+theorem row784 : state rows 784=some (⟨9879238326845964252354352,9879238326845964252354353,0⟩:PivotBox.Box) :=
+  (state_advance rows 768 _ row768 16).trans (by decide)
+theorem row800 : state rows 800=some (⟨20960725627303874178620695,20960725627303874178620696,0⟩:PivotBox.Box) :=
+  (state_advance rows 784 _ row784 16).trans (by decide)
+theorem row816 : state rows 816=some (⟨22186414484350923885756395,22186414484350923885756396,0⟩:PivotBox.Box) :=
+  (state_advance rows 800 _ row800 16).trans (by decide)
+theorem row832 : state rows 832=some (⟨7518989827276237378082098,7518989827276237378082099,0⟩:PivotBox.Box) :=
+  (state_advance rows 816 _ row816 16).trans (by decide)
+theorem row848 : state rows 848=some (⟨22113193641708846154473776,22113193641708846154473777,0⟩:PivotBox.Box) :=
+  (state_advance rows 832 _ row832 16).trans (by decide)
+theorem row864 : state rows 864=some (⟨15108755532624376080409951,15108755532624376080409952,0⟩:PivotBox.Box) :=
+  (state_advance rows 848 _ row848 16).trans (by decide)
+theorem row880 : state rows 880=some (⟨10097215724471516344717437,10097215724471516344717438,0⟩:PivotBox.Box) :=
+  (state_advance rows 864 _ row864 16).trans (by decide)
+theorem row896 : state rows 896=some (⟨12357071809061290016713395,12357071809061290016713396,0⟩:PivotBox.Box) :=
+  (state_advance rows 880 _ row880 16).trans (by decide)
+theorem row912 : state rows 912=some (⟨16488650694565256298680107,16488650694565256298680112,0⟩:PivotBox.Box) :=
+  (state_advance rows 896 _ row896 16).trans (by decide)
+theorem row928 : state rows 928=some (⟨8296172195245420730565795,8296172195245420730565796,0⟩:PivotBox.Box) :=
+  (state_advance rows 912 _ row912 16).trans (by decide)
+theorem row944 : state rows 944=some (⟨17668617330616357957249192,17668617330616357957249193,0⟩:PivotBox.Box) :=
+  (state_advance rows 928 _ row928 16).trans (by decide)
+theorem row960 : state rows 960=some (⟨12770589263891203010210867,12770589263891203010210868,0⟩:PivotBox.Box) :=
+  (state_advance rows 944 _ row944 16).trans (by decide)
+theorem row976 : state rows 976=some (⟨16113333158894862769505816,16113333158894862769505817,0⟩:PivotBox.Box) :=
+  (state_advance rows 960 _ row960 16).trans (by decide)
+theorem row992 : state rows 992=some (⟨12131928193662237724873643,12131928193662237724873644,0⟩:PivotBox.Box) :=
+  (state_advance rows 976 _ row976 16).trans (by decide)
+theorem row1008 : state rows 1008=some (⟨6782045216024866599529141,6782045216024866599529142,0⟩:PivotBox.Box) :=
+  (state_advance rows 992 _ row992 16).trans (by decide)
+theorem row1024 : state rows 1024=some (⟨20372159845308255321222013,20372159845308255321222014,0⟩:PivotBox.Box) :=
+  (state_advance rows 1008 _ row1008 16).trans (by decide)
+theorem row1040 : state rows 1040=some (⟨13656127944540716918049693,13656127944540716918049694,0⟩:PivotBox.Box) :=
+  (state_advance rows 1024 _ row1024 16).trans (by decide)
+theorem row1056 : state rows 1056=some (⟨19684456283753521626538283,19684456283753521626538284,0⟩:PivotBox.Box) :=
+  (state_advance rows 1040 _ row1040 16).trans (by decide)
+theorem row1072 : state rows 1072=some (⟨25250755954494552129712252,25250755954494552129712253,0⟩:PivotBox.Box) :=
+  (state_advance rows 1056 _ row1056 16).trans (by decide)
+theorem row1088 : state rows 1088=some (⟨5974460409477949581591747,5974460409477949581591748,0⟩:PivotBox.Box) :=
+  (state_advance rows 1072 _ row1072 16).trans (by decide)
+theorem row1104 : state rows 1104=some (⟨13358573652862729414866655,13358573652862729414866656,0⟩:PivotBox.Box) :=
+  (state_advance rows 1088 _ row1088 16).trans (by decide)
+theorem row1120 : state rows 1120=some (⟨6912233969598945587295249,6912233969598945587295250,0⟩:PivotBox.Box) :=
+  (state_advance rows 1104 _ row1104 16).trans (by decide)
+theorem row1136 : state rows 1136=some (⟨15455386281459779282815763,15455386281459779282815764,0⟩:PivotBox.Box) :=
+  (state_advance rows 1120 _ row1120 16).trans (by decide)
+theorem row1152 : state rows 1152=some (⟨16013252936028302590548054,16013252936028302590548055,0⟩:PivotBox.Box) :=
+  (state_advance rows 1136 _ row1136 16).trans (by decide)
+theorem row1168 : state rows 1168=some (⟨19145482025546453658782705,19145482025546453658782706,0⟩:PivotBox.Box) :=
+  (state_advance rows 1152 _ row1152 16).trans (by decide)
+theorem row1184 : state rows 1184=some (⟨19344112394823814951932675,19344112394823814951932676,0⟩:PivotBox.Box) :=
+  (state_advance rows 1168 _ row1168 16).trans (by decide)
+theorem row1200 : state rows 1200=some (⟨9104267569141889454834748,9104267569141889454834749,0⟩:PivotBox.Box) :=
+  (state_advance rows 1184 _ row1184 16).trans (by decide)
+theorem row1216 : state rows 1216=some (⟨11534318306891149142668333,11534318306891149142668334,0⟩:PivotBox.Box) :=
+  (state_advance rows 1200 _ row1200 16).trans (by decide)
+theorem row1232 : state rows 1232=some (⟨16408437436903339645680096,16408437436903339645680097,0⟩:PivotBox.Box) :=
+  (state_advance rows 1216 _ row1216 16).trans (by decide)
+theorem row1248 : state rows 1248=some (⟨13408584177933309413208328,13408584177933309413208329,0⟩:PivotBox.Box) :=
+  (state_advance rows 1232 _ row1232 16).trans (by decide)
+theorem row1264 : state rows 1264=some (⟨21315150424795271301093728,21315150424795271301093729,0⟩:PivotBox.Box) :=
+  (state_advance rows 1248 _ row1248 16).trans (by decide)
+theorem row1280 : state rows 1280=some (⟨11505142778088014716422079,11505142778088014716422080,0⟩:PivotBox.Box) :=
+  (state_advance rows 1264 _ row1264 16).trans (by decide)
+theorem row1296 : state rows 1296=some (⟨17450037424125765106403731,17450037424125765106403732,0⟩:PivotBox.Box) :=
+  (state_advance rows 1280 _ row1280 16).trans (by decide)
+theorem row1312 : state rows 1312=some (⟨15634187882955801018586875,15634187882955801018586876,0⟩:PivotBox.Box) :=
+  (state_advance rows 1296 _ row1296 16).trans (by decide)
+theorem row1328 : state rows 1328=some (⟨11273972183891854719191984,11273972183891854719191985,0⟩:PivotBox.Box) :=
+  (state_advance rows 1312 _ row1312 16).trans (by decide)
+theorem row1344 : state rows 1344=some (⟨9160472027650425632134753,9160472027650425632134754,0⟩:PivotBox.Box) :=
+  (state_advance rows 1328 _ row1328 16).trans (by decide)
+theorem row1360 : state rows 1360=some (⟨9407414173709900664309476,9407414173709900664309477,0⟩:PivotBox.Box) :=
+  (state_advance rows 1344 _ row1344 16).trans (by decide)
+theorem row1376 : state rows 1376=some (⟨23605440240707483402726709,23605440240707483402726710,0⟩:PivotBox.Box) :=
+  (state_advance rows 1360 _ row1360 16).trans (by decide)
+theorem row1392 : state rows 1392=some (⟨10874414553270437135177615,10874414553270437135177616,0⟩:PivotBox.Box) :=
+  (state_advance rows 1376 _ row1376 16).trans (by decide)
+theorem row1408 : state rows 1408=some (⟨6632440884407206447912731,6632440884407206447912732,0⟩:PivotBox.Box) :=
+  (state_advance rows 1392 _ row1392 16).trans (by decide)
+theorem row1424 : state rows 1424=some (⟨12717292461291345186461210,12717292461291345186461211,0⟩:PivotBox.Box) :=
+  (state_advance rows 1408 _ row1408 16).trans (by decide)
+theorem row1440 : state rows 1440=some (⟨13865246613037795962715759,13865246613037795962715760,0⟩:PivotBox.Box) :=
+  (state_advance rows 1424 _ row1424 16).trans (by decide)
+theorem row1456 : state rows 1456=some (⟨8109265574911589962643252,8109265574911589962643253,0⟩:PivotBox.Box) :=
+  (state_advance rows 1440 _ row1440 16).trans (by decide)
+theorem row1472 : state rows 1472=some (⟨4134395992794046398361444,4134395992794046398361445,0⟩:PivotBox.Box) :=
+  (state_advance rows 1456 _ row1456 16).trans (by decide)
+theorem row1488 : state rows 1488=some (⟨5980278921410498352285175,5980278921410498352285176,0⟩:PivotBox.Box) :=
+  (state_advance rows 1472 _ row1472 16).trans (by decide)
+theorem row1504 : state rows 1504=some (⟨25942114547257564106193934,25942114547257564106193935,0⟩:PivotBox.Box) :=
+  (state_advance rows 1488 _ row1488 16).trans (by decide)
+theorem row1520 : state rows 1520=some (⟨9099487527398172675907752,9099487527398172675907753,0⟩:PivotBox.Box) :=
+  (state_advance rows 1504 _ row1504 16).trans (by decide)
+theorem row1536 : state rows 1536=some (⟨9870600117516267003124325,9870600117516267003124326,0⟩:PivotBox.Box) :=
+  (state_advance rows 1520 _ row1520 16).trans (by decide)
+theorem row1552 : state rows 1552=some (⟨18767950150317708589567695,18767950150317708589567696,0⟩:PivotBox.Box) :=
+  (state_advance rows 1536 _ row1536 16).trans (by decide)
+theorem row1568 : state rows 1568=some (⟨14765186854671824856592286,14765186854671824856592287,0⟩:PivotBox.Box) :=
+  (state_advance rows 1552 _ row1552 16).trans (by decide)
+theorem row1584 : state rows 1584=some (⟨9872296050077316086195927,9872296050077316086195928,0⟩:PivotBox.Box) :=
+  (state_advance rows 1568 _ row1568 16).trans (by decide)
+theorem row1600 : state rows 1600=some (⟨6851793188719393461397714,6851793188719393461397715,0⟩:PivotBox.Box) :=
+  (state_advance rows 1584 _ row1584 16).trans (by decide)
+theorem row1616 : state rows 1616=some (⟨5988641106545457726800764,5988641106545457726800765,0⟩:PivotBox.Box) :=
+  (state_advance rows 1600 _ row1600 16).trans (by decide)
+theorem row1632 : state rows 1632=some (⟨9668803606417971677619930,9668803606417971677619931,0⟩:PivotBox.Box) :=
+  (state_advance rows 1616 _ row1616 16).trans (by decide)
+theorem row1648 : state rows 1648=some (⟨11473757102575277221092663,11473757102575277221092664,0⟩:PivotBox.Box) :=
+  (state_advance rows 1632 _ row1632 16).trans (by decide)
+theorem row1664 : state rows 1664=some (⟨3041693373526184405611367,3041693373526184405611368,0⟩:PivotBox.Box) :=
+  (state_advance rows 1648 _ row1648 16).trans (by decide)
+theorem row1680 : state rows 1680=some (⟨19661311372901241099185094,19661311372901241099185095,0⟩:PivotBox.Box) :=
+  (state_advance rows 1664 _ row1664 16).trans (by decide)
+theorem row1696 : state rows 1696=some (⟨10926338870259835957805029,10926338870259835957805030,0⟩:PivotBox.Box) :=
+  (state_advance rows 1680 _ row1680 16).trans (by decide)
+theorem row1712 : state rows 1712=some (⟨10590523244826761349798119,10590523244826761349798120,0⟩:PivotBox.Box) :=
+  (state_advance rows 1696 _ row1696 16).trans (by decide)
+theorem row1728 : state rows 1728=some (⟨4933573662901905345412798,4933573662901905345412799,0⟩:PivotBox.Box) :=
+  (state_advance rows 1712 _ row1712 16).trans (by decide)
+theorem row1744 : state rows 1744=some (⟨17401881762036594480321392,17401881762036594480321393,0⟩:PivotBox.Box) :=
+  (state_advance rows 1728 _ row1728 16).trans (by decide)
+theorem row1760 : state rows 1760=some (⟨16112239507319925163126941,16112239507319925163126942,0⟩:PivotBox.Box) :=
+  (state_advance rows 1744 _ row1744 16).trans (by decide)
+theorem row1776 : state rows 1776=some (⟨21625268698231292295780364,21625268698231292295780365,0⟩:PivotBox.Box) :=
+  (state_advance rows 1760 _ row1760 16).trans (by decide)
+theorem row1792 : state rows 1792=some (⟨12920155963101544837501579,12920155963101544837501580,0⟩:PivotBox.Box) :=
+  (state_advance rows 1776 _ row1776 16).trans (by decide)
+theorem row1808 : state rows 1808=some (⟨15226614964615593681089572,15226614964615593681089573,0⟩:PivotBox.Box) :=
+  (state_advance rows 1792 _ row1792 16).trans (by decide)
+theorem row1824 : state rows 1824=some (⟨23807034266388984167335568,23807034266388984167335569,0⟩:PivotBox.Box) :=
+  (state_advance rows 1808 _ row1808 16).trans (by decide)
+theorem row1840 : state rows 1840=some (⟨17164264269856475573867849,17164264269856475573867850,0⟩:PivotBox.Box) :=
+  (state_advance rows 1824 _ row1824 16).trans (by decide)
+theorem row1856 : state rows 1856=some (⟨12833164583327854571940472,12833164583327854571940473,0⟩:PivotBox.Box) :=
+  (state_advance rows 1840 _ row1840 16).trans (by decide)
+theorem row1872 : state rows 1872=some (⟨17544298553449436903735139,17544298553449436903735140,0⟩:PivotBox.Box) :=
+  (state_advance rows 1856 _ row1856 16).trans (by decide)
+theorem row1888 : state rows 1888=some (⟨3693465902737791088013488,3693465902737791088013489,0⟩:PivotBox.Box) :=
+  (state_advance rows 1872 _ row1872 16).trans (by decide)
+theorem row1904 : state rows 1904=some (⟨11311452785659299458242120,11311452785659299458242121,0⟩:PivotBox.Box) :=
+  (state_advance rows 1888 _ row1888 16).trans (by decide)
+theorem row1920 : state rows 1920=some (⟨9533540641897832405135976,9533540641897832405135977,0⟩:PivotBox.Box) :=
+  (state_advance rows 1904 _ row1904 16).trans (by decide)
+theorem row1936 : state rows 1936=some (⟨18673851533065969035409316,18673851533065969035409317,0⟩:PivotBox.Box) :=
+  (state_advance rows 1920 _ row1920 16).trans (by decide)
+theorem row1952 : state rows 1952=some (⟨14568133716542972923412198,14568133716542972923412199,0⟩:PivotBox.Box) :=
+  (state_advance rows 1936 _ row1936 16).trans (by decide)
+theorem row1968 : state rows 1968=some (⟨8045144002857214940313713,8045144002857214940313714,0⟩:PivotBox.Box) :=
+  (state_advance rows 1952 _ row1952 16).trans (by decide)
+theorem row1984 : state rows 1984=some (⟨6893148260620676768579236,6893148260620676768579237,0⟩:PivotBox.Box) :=
+  (state_advance rows 1968 _ row1968 16).trans (by decide)
+theorem row2000 : state rows 2000=some (⟨19470909956702876149664872,19470909956702876149664873,0⟩:PivotBox.Box) :=
+  (state_advance rows 1984 _ row1984 16).trans (by decide)
+theorem row2016 : state rows 2016=some (⟨22233171634097551210969956,22233171634097551210969957,0⟩:PivotBox.Box) :=
+  (state_advance rows 2000 _ row2000 16).trans (by decide)
+theorem row2032 : state rows 2032=some (⟨13379782524017357208635554,13379782524017357208635555,0⟩:PivotBox.Box) :=
+  (state_advance rows 2016 _ row2016 16).trans (by decide)
+theorem row2048 : state rows 2048=some (⟨21225613922936314571286225,21225613922936314571286226,0⟩:PivotBox.Box) :=
+  (state_advance rows 2032 _ row2032 16).trans (by decide)
+theorem row2064 : state rows 2064=some (⟨17895955594100245941884510,17895955594100245941884511,0⟩:PivotBox.Box) :=
+  (state_advance rows 2048 _ row2048 16).trans (by decide)
+theorem row2080 : state rows 2080=some (⟨20150295389108474744573307,20150295389108474744573308,0⟩:PivotBox.Box) :=
+  (state_advance rows 2064 _ row2064 16).trans (by decide)
+theorem row2096 : state rows 2096=some (⟨8669407700768314714366100,8669407700768314714366101,0⟩:PivotBox.Box) :=
+  (state_advance rows 2080 _ row2080 16).trans (by decide)
+theorem row2112 : state rows 2112=some (⟨9374221102645134027633718,9374221102645134027633719,0⟩:PivotBox.Box) :=
+  (state_advance rows 2096 _ row2096 16).trans (by decide)
+theorem row2128 : state rows 2128=some (⟨18634836036886268725679514,18634836036886268725679515,0⟩:PivotBox.Box) :=
+  (state_advance rows 2112 _ row2112 16).trans (by decide)
+theorem row2144 : state rows 2144=some (⟨5776597736498391600977208,5776597736498391600977209,0⟩:PivotBox.Box) :=
+  (state_advance rows 2128 _ row2128 16).trans (by decide)
+theorem row2160 : state rows 2160=some (⟨25320166476159704722130634,25320166476159704722130635,0⟩:PivotBox.Box) :=
+  (state_advance rows 2144 _ row2144 16).trans (by decide)
+theorem row2176 : state rows 2176=some (⟨902364768744581242474366,902364768744581242474367,0⟩:PivotBox.Box) :=
+  (state_advance rows 2160 _ row2160 16).trans (by decide)
+theorem row2192 : state rows 2192=some (⟨15309271671562137988381563,15309271671562137988381564,0⟩:PivotBox.Box) :=
+  (state_advance rows 2176 _ row2176 16).trans (by decide)
+theorem row2208 : state rows 2208=some (⟨10867267186896576669170593,10867267186896576669170594,0⟩:PivotBox.Box) :=
+  (state_advance rows 2192 _ row2192 16).trans (by decide)
+theorem row2224 : state rows 2224=some (⟨3582133024136139623103723,3582133024136139623103724,0⟩:PivotBox.Box) :=
+  (state_advance rows 2208 _ row2208 16).trans (by decide)
+theorem row2240 : state rows 2240=some (⟨20727519820151202770432806,20727519820151202770432807,0⟩:PivotBox.Box) :=
+  (state_advance rows 2224 _ row2224 16).trans (by decide)
+theorem row2256 : state rows 2256=some (⟨14874017807448184882017420,14874017807448184882017421,0⟩:PivotBox.Box) :=
+  (state_advance rows 2240 _ row2240 16).trans (by decide)
+theorem row2272 : state rows 2272=some (⟨18457171259775446756144581,18457171259775446756144582,0⟩:PivotBox.Box) :=
+  (state_advance rows 2256 _ row2256 16).trans (by decide)
+theorem row2288 : state rows 2288=some (⟨16424118832157709595685,16424118832157709893881,0⟩:PivotBox.Box) :=
+  (state_advance rows 2272 _ row2272 16).trans (by decide)
+theorem row2304 : state rows 2304=some (⟨22384387157055706273068093,22384387157055706273068094,0⟩:PivotBox.Box) :=
+  (state_advance rows 2288 _ row2288 16).trans (by decide)
+theorem row2320 : state rows 2320=some (⟨19833902999497662697023212,19833902999497662697023213,0⟩:PivotBox.Box) :=
+  (state_advance rows 2304 _ row2304 16).trans (by decide)
+theorem row2336 : state rows 2336=some (⟨23628130148961843070683512,23628130148961843070683513,0⟩:PivotBox.Box) :=
+  (state_advance rows 2320 _ row2320 16).trans (by decide)
+theorem row2352 : state rows 2352=some (⟨11449857833274301950676193,11449857833274301950676194,0⟩:PivotBox.Box) :=
+  (state_advance rows 2336 _ row2336 16).trans (by decide)
+theorem row2368 : state rows 2368=some (⟨21146829495940976559930512,21146829495940976559930513,0⟩:PivotBox.Box) :=
+  (state_advance rows 2352 _ row2352 16).trans (by decide)
+theorem row2384 : state rows 2384=some (⟨18514567734431717021644031,18514567734431717021644032,0⟩:PivotBox.Box) :=
+  (state_advance rows 2368 _ row2368 16).trans (by decide)
+theorem row2400 : state rows 2400=some (⟨13515908867514924299270725,13515908867514924299270727,0⟩:PivotBox.Box) :=
+  (state_advance rows 2384 _ row2384 16).trans (by decide)
+theorem row2416 : state rows 2416=some (⟨17715162818177789694027292,17715162818177789694027293,0⟩:PivotBox.Box) :=
+  (state_advance rows 2400 _ row2400 16).trans (by decide)
+theorem row2432 : state rows 2432=some (⟨21389120287374078252621121,21389120287374078252621122,0⟩:PivotBox.Box) :=
+  (state_advance rows 2416 _ row2416 16).trans (by decide)
+theorem row2448 : state rows 2448=some (⟨8603737947092578942660715,8603737947092578942660716,0⟩:PivotBox.Box) :=
+  (state_advance rows 2432 _ row2432 16).trans (by decide)
+theorem row2464 : state rows 2464=some (⟨11137752720129909925150227,11137752720129909925150228,0⟩:PivotBox.Box) :=
+  (state_advance rows 2448 _ row2448 16).trans (by decide)
+theorem row2480 : state rows 2480=some (⟨9218805215308353174004025,9218805215308353174004026,0⟩:PivotBox.Box) :=
+  (state_advance rows 2464 _ row2464 16).trans (by decide)
+theorem row2496 : state rows 2496=some (⟨14683486933394428699838944,14683486933394428699838945,0⟩:PivotBox.Box) :=
+  (state_advance rows 2480 _ row2480 16).trans (by decide)
+theorem row2512 : state rows 2512=some (⟨11539822165062954592517903,11539822165062954592517904,0⟩:PivotBox.Box) :=
+  (state_advance rows 2496 _ row2496 16).trans (by decide)
+theorem row2528 : state rows 2528=some (⟨14457624830562497000161956,14457624830562497000161957,0⟩:PivotBox.Box) :=
+  (state_advance rows 2512 _ row2512 16).trans (by decide)
+theorem row2544 : state rows 2544=some (⟨17657145861826146581749050,17657145861826146581749051,0⟩:PivotBox.Box) :=
+  (state_advance rows 2528 _ row2528 16).trans (by decide)
+theorem row2560 : state rows 2560=some (⟨12039240722223441099935639,12039240722223441099935640,0⟩:PivotBox.Box) :=
+  (state_advance rows 2544 _ row2544 16).trans (by decide)
+theorem row2576 : state rows 2576=some (⟨15340858608774754361263562,15340858608774754361263563,0⟩:PivotBox.Box) :=
+  (state_advance rows 2560 _ row2560 16).trans (by decide)
+theorem row2592 : state rows 2592=some (⟨10534312654610962752881556,10534312654610962752881557,0⟩:PivotBox.Box) :=
+  (state_advance rows 2576 _ row2576 16).trans (by decide)
+theorem row2608 : state rows 2608=some (⟨8983467215438112269603031,8983467215438112269603032,0⟩:PivotBox.Box) :=
+  (state_advance rows 2592 _ row2592 16).trans (by decide)
+theorem row2624 : state rows 2624=some (⟨8786405902826351477155629,8786405902826351477155630,0⟩:PivotBox.Box) :=
+  (state_advance rows 2608 _ row2608 16).trans (by decide)
+theorem row2640 : state rows 2640=some (⟨18727629206864458711436066,18727629206864458711436067,0⟩:PivotBox.Box) :=
+  (state_advance rows 2624 _ row2624 16).trans (by decide)
+theorem row2656 : state rows 2656=some (⟨19373040380551558804328963,19373040380551558804328964,0⟩:PivotBox.Box) :=
+  (state_advance rows 2640 _ row2640 16).trans (by decide)
+theorem row2672 : state rows 2672=some (⟨7753395769860358652744795,7753395769860358652744796,0⟩:PivotBox.Box) :=
+  (state_advance rows 2656 _ row2656 16).trans (by decide)
+theorem row2688 : state rows 2688=some (⟨10056089834977050590017365,10056089834977050590017366,0⟩:PivotBox.Box) :=
+  (state_advance rows 2672 _ row2672 16).trans (by decide)
+theorem row2704 : state rows 2704=some (⟨11577976146881100202217496,11577976146881100202217497,0⟩:PivotBox.Box) :=
+  (state_advance rows 2688 _ row2688 16).trans (by decide)
+theorem row2720 : state rows 2720=some (⟨17441595902024161733613261,17441595902024161733613262,0⟩:PivotBox.Box) :=
+  (state_advance rows 2704 _ row2704 16).trans (by decide)
+theorem row2736 : state rows 2736=some (⟨16253548939051846575651903,16253548939051846575651904,0⟩:PivotBox.Box) :=
+  (state_advance rows 2720 _ row2720 16).trans (by decide)
+theorem row2752 : state rows 2752=some (⟨18980627311923755922718852,18980627311923755922718853,0⟩:PivotBox.Box) :=
+  (state_advance rows 2736 _ row2736 16).trans (by decide)
+theorem row2768 : state rows 2768=some (⟨17920606007577189793864466,17920606007577189793864467,0⟩:PivotBox.Box) :=
+  (state_advance rows 2752 _ row2752 16).trans (by decide)
+theorem row2784 : state rows 2784=some (⟨5371381096605715187371729,5371381096605715187371730,0⟩:PivotBox.Box) :=
+  (state_advance rows 2768 _ row2768 16).trans (by decide)
+theorem row2800 : state rows 2800=some (⟨18654008989341310755368816,18654008989341310755368817,0⟩:PivotBox.Box) :=
+  (state_advance rows 2784 _ row2784 16).trans (by decide)
+theorem row2816 : state rows 2816=some (⟨22692782354586096230508264,22692782354586096230508265,0⟩:PivotBox.Box) :=
+  (state_advance rows 2800 _ row2800 16).trans (by decide)
+theorem row2832 : state rows 2832=some (⟨16910817679303671307715199,16910817679303671307715200,0⟩:PivotBox.Box) :=
+  (state_advance rows 2816 _ row2816 16).trans (by decide)
+theorem row2848 : state rows 2848=some (⟨10169773082966715272480109,10169773082966715272480110,0⟩:PivotBox.Box) :=
+  (state_advance rows 2832 _ row2832 16).trans (by decide)
+theorem row2864 : state rows 2864=some (⟨4907691716094850238219931,4907691716094850238219932,0⟩:PivotBox.Box) :=
+  (state_advance rows 2848 _ row2848 16).trans (by decide)
+theorem row2880 : state rows 2880=some (⟨22431259026023576417084054,22431259026023576417084055,0⟩:PivotBox.Box) :=
+  (state_advance rows 2864 _ row2864 16).trans (by decide)
+theorem row2896 : state rows 2896=some (⟨6378163047824518119260024,6378163047824518119260025,0⟩:PivotBox.Box) :=
+  (state_advance rows 2880 _ row2880 16).trans (by decide)
+theorem row2912 : state rows 2912=some (⟨13926166558772337710914389,13926166558772337710914390,0⟩:PivotBox.Box) :=
+  (state_advance rows 2896 _ row2896 16).trans (by decide)
+theorem row2928 : state rows 2928=some (⟨18074412918616843229289626,18074412918616843229289627,0⟩:PivotBox.Box) :=
+  (state_advance rows 2912 _ row2912 16).trans (by decide)
+theorem row2944 : state rows 2944=some (⟨14549403014081207192522939,14549403014081207192522940,0⟩:PivotBox.Box) :=
+  (state_advance rows 2928 _ row2928 16).trans (by decide)
+theorem row2960 : state rows 2960=some (⟨7530393526126173443695583,7530393526126173443695584,0⟩:PivotBox.Box) :=
+  (state_advance rows 2944 _ row2944 16).trans (by decide)
+theorem row2976 : state rows 2976=some (⟨14399992381149182219706789,14399992381149182219706791,0⟩:PivotBox.Box) :=
+  (state_advance rows 2960 _ row2960 16).trans (by decide)
+theorem row2992 : state rows 2992=some (⟨15686444260848243796885949,15686444260848243796885950,0⟩:PivotBox.Box) :=
+  (state_advance rows 2976 _ row2976 16).trans (by decide)
+theorem row3008 : state rows 3008=some (⟨16028899778259390128879194,16028899778259390128879195,0⟩:PivotBox.Box) :=
+  (state_advance rows 2992 _ row2992 16).trans (by decide)
+theorem row3024 : state rows 3024=some (⟨9504817814249484877187463,9504817814249484877187464,0⟩:PivotBox.Box) :=
+  (state_advance rows 3008 _ row3008 16).trans (by decide)
+theorem row3040 : state rows 3040=some (⟨16452164537809275601527101,16452164537809275601527102,0⟩:PivotBox.Box) :=
+  (state_advance rows 3024 _ row3024 16).trans (by decide)
+theorem row3056 : state rows 3056=some (⟨7791805741948297515418546,7791805741948297515418547,0⟩:PivotBox.Box) :=
+  (state_advance rows 3040 _ row3040 16).trans (by decide)
+theorem row3072 : state rows 3072=some (⟨20616444382340639563078163,20616444382340639563078164,0⟩:PivotBox.Box) :=
+  (state_advance rows 3056 _ row3056 16).trans (by decide)
+theorem row3088 : state rows 3088=some (⟨5432724965670986923991929,5432724965670986923991930,0⟩:PivotBox.Box) :=
+  (state_advance rows 3072 _ row3072 16).trans (by decide)
+theorem row3104 : state rows 3104=some (⟨10295723541738386246923909,10295723541738386246923910,0⟩:PivotBox.Box) :=
+  (state_advance rows 3088 _ row3088 16).trans (by decide)
+theorem row3120 : state rows 3120=some (⟨8053063995080477103416100,8053063995080477103416101,0⟩:PivotBox.Box) :=
+  (state_advance rows 3104 _ row3104 16).trans (by decide)
+theorem row3136 : state rows 3136=some (⟨7161800523299049155400022,7161800523299049155400023,0⟩:PivotBox.Box) :=
+  (state_advance rows 3120 _ row3120 16).trans (by decide)
+theorem row3152 : state rows 3152=some (⟨26380720000692872611264061,26380720000692872611264062,0⟩:PivotBox.Box) :=
+  (state_advance rows 3136 _ row3136 16).trans (by decide)
+theorem row3168 : state rows 3168=some (⟨6613521203555922220215883,6613521203555922220215884,0⟩:PivotBox.Box) :=
+  (state_advance rows 3152 _ row3152 16).trans (by decide)
+theorem row3184 : state rows 3184=some (⟨19480050683233511049809691,19480050683233511049809692,0⟩:PivotBox.Box) :=
+  (state_advance rows 3168 _ row3168 16).trans (by decide)
+theorem row3200 : state rows 3200=some (⟨20073817798204155675276152,20073817798204155675276153,0⟩:PivotBox.Box) :=
+  (state_advance rows 3184 _ row3184 16).trans (by decide)
+theorem row3216 : state rows 3216=some (⟨8038056461258838888316960,8038056461258838888316961,0⟩:PivotBox.Box) :=
+  (state_advance rows 3200 _ row3200 16).trans (by decide)
+theorem row3232 : state rows 3232=some (⟨8794658387768226904206524,8794658387768226904206525,0⟩:PivotBox.Box) :=
+  (state_advance rows 3216 _ row3216 16).trans (by decide)
+theorem row3248 : state rows 3248=some (⟨16465006126452399703669297,16465006126452399703669298,0⟩:PivotBox.Box) :=
+  (state_advance rows 3232 _ row3232 16).trans (by decide)
+theorem row3264 : state rows 3264=some (⟨16356464251287078054452965,16356464251287078054452966,0⟩:PivotBox.Box) :=
+  (state_advance rows 3248 _ row3248 16).trans (by decide)
+theorem row3280 : state rows 3280=some (⟨13923107249798685053313616,13923107249798685053313617,0⟩:PivotBox.Box) :=
+  (state_advance rows 3264 _ row3264 16).trans (by decide)
+theorem row3296 : state rows 3296=some (⟨12916481300580132251664770,12916481300580132251664771,0⟩:PivotBox.Box) :=
+  (state_advance rows 3280 _ row3280 16).trans (by decide)
+theorem row3312 : state rows 3312=some (⟨12149751613028850196278666,12149751613028850196278667,0⟩:PivotBox.Box) :=
+  (state_advance rows 3296 _ row3296 16).trans (by decide)
+theorem row3328 : state rows 3328=some (⟨16520458827404812787048440,16520458827404812787048441,0⟩:PivotBox.Box) :=
+  (state_advance rows 3312 _ row3312 16).trans (by decide)
+theorem row3344 : state rows 3344=some (⟨12582017581049215378930217,12582017581049215378930218,0⟩:PivotBox.Box) :=
+  (state_advance rows 3328 _ row3328 16).trans (by decide)
+theorem row3360 : state rows 3360=some (⟨11083485354103940384723512,11083485354103940384723513,0⟩:PivotBox.Box) :=
+  (state_advance rows 3344 _ row3344 16).trans (by decide)
+theorem row3376 : state rows 3376=some (⟨19739330815797919126482574,19739330815797919126482575,0⟩:PivotBox.Box) :=
+  (state_advance rows 3360 _ row3360 16).trans (by decide)
+theorem row3392 : state rows 3392=some (⟨8603313749671955620314327,8603313749671955620314328,0⟩:PivotBox.Box) :=
+  (state_advance rows 3376 _ row3376 16).trans (by decide)
+theorem row3408 : state rows 3408=some (⟨8547194225494415109023250,8547194225494415109023251,0⟩:PivotBox.Box) :=
+  (state_advance rows 3392 _ row3392 16).trans (by decide)
+theorem row3424 : state rows 3424=some (⟨11487580179379310670908722,11487580179379310670908723,0⟩:PivotBox.Box) :=
+  (state_advance rows 3408 _ row3408 16).trans (by decide)
+theorem row3440 : state rows 3440=some (⟨16409473820566833626473753,16409473820566833626473754,0⟩:PivotBox.Box) :=
+  (state_advance rows 3424 _ row3424 16).trans (by decide)
+theorem row3456 : state rows 3456=some (⟨14054961652745311191564460,14054961652745311191564461,0⟩:PivotBox.Box) :=
+  (state_advance rows 3440 _ row3440 16).trans (by decide)
+theorem row3472 : state rows 3472=some (⟨16842126928169556133869472,16842126928169556133869473,0⟩:PivotBox.Box) :=
+  (state_advance rows 3456 _ row3456 16).trans (by decide)
+theorem row3488 : state rows 3488=some (⟨6929318639551671302062759,6929318639551671302062760,0⟩:PivotBox.Box) :=
+  (state_advance rows 3472 _ row3472 16).trans (by decide)
+theorem row3504 : state rows 3504=some (⟨14944272565138873351679934,14944272565138873351679935,0⟩:PivotBox.Box) :=
+  (state_advance rows 3488 _ row3488 16).trans (by decide)
+theorem row3520 : state rows 3520=some (⟨18756187314782595227450350,18756187314782595227450351,0⟩:PivotBox.Box) :=
+  (state_advance rows 3504 _ row3504 16).trans (by decide)
+theorem row3536 : state rows 3536=some (⟨2854063407842452123877988,2854063407842452123877989,0⟩:PivotBox.Box) :=
+  (state_advance rows 3520 _ row3520 16).trans (by decide)
+theorem row3552 : state rows 3552=some (⟨14116326350235099084692657,14116326350235099084692658,0⟩:PivotBox.Box) :=
+  (state_advance rows 3536 _ row3536 16).trans (by decide)
+theorem row3568 : state rows 3568=some (⟨2404850240174859963187192,2404850240174859963187193,0⟩:PivotBox.Box) :=
+  (state_advance rows 3552 _ row3552 16).trans (by decide)
+theorem row3584 : state rows 3584=some (⟨24714698176240075959108684,24714698176240075959108685,0⟩:PivotBox.Box) :=
+  (state_advance rows 3568 _ row3568 16).trans (by decide)
+theorem row3600 : state rows 3600=some (⟨21832985573025480305221286,21832985573025480305221287,0⟩:PivotBox.Box) :=
+  (state_advance rows 3584 _ row3584 16).trans (by decide)
+theorem row3616 : state rows 3616=some (⟨18901865516617378332832084,18901865516617378332832085,0⟩:PivotBox.Box) :=
+  (state_advance rows 3600 _ row3600 16).trans (by decide)
+theorem row3632 : state rows 3632=some (⟨23824457897224485214734944,23824457897224485214734945,0⟩:PivotBox.Box) :=
+  (state_advance rows 3616 _ row3616 16).trans (by decide)
+theorem row3648 : state rows 3648=some (⟨19808379479826392759240417,19808379479826392759240418,0⟩:PivotBox.Box) :=
+  (state_advance rows 3632 _ row3632 16).trans (by decide)
+theorem row3664 : state rows 3664=some (⟨23179871110152997159038083,23179871110152997159038084,0⟩:PivotBox.Box) :=
+  (state_advance rows 3648 _ row3648 16).trans (by decide)
+theorem row3680 : state rows 3680=some (⟨-361178090300155467894603,-361178090300155467894602,1⟩:PivotBox.Box) :=
+  (state_advance rows 3664 _ row3664 16).trans (by decide)
+theorem row3696 : state rows 3696=some (⟨19932643705122409537005444,19932643705122409537005445,1⟩:PivotBox.Box) :=
+  (state_advance rows 3680 _ row3680 16).trans (by decide)
+theorem row3712 : state rows 3712=some (⟨8447494919726906109300698,8447494919726906109300699,1⟩:PivotBox.Box) :=
+  (state_advance rows 3696 _ row3696 16).trans (by decide)
+theorem row3728 : state rows 3728=some (⟨17668200623122022666011409,17668200623122022666011410,1⟩:PivotBox.Box) :=
+  (state_advance rows 3712 _ row3712 16).trans (by decide)
+theorem row3744 : state rows 3744=some (⟨7597169167392009113936109,7597169167392009113936110,1⟩:PivotBox.Box) :=
+  (state_advance rows 3728 _ row3728 16).trans (by decide)
+theorem row3760 : state rows 3760=some (⟨16072555891030820987543390,16072555891030820987543391,1⟩:PivotBox.Box) :=
+  (state_advance rows 3744 _ row3744 16).trans (by decide)
+theorem row3776 : state rows 3776=some (⟨24378597701628574815371865,24378597701628574815371866,1⟩:PivotBox.Box) :=
+  (state_advance rows 3760 _ row3760 16).trans (by decide)
+theorem row3792 : state rows 3792=some (⟨18511651064795039831290997,18511651064795039831290998,1⟩:PivotBox.Box) :=
+  (state_advance rows 3776 _ row3776 16).trans (by decide)
+theorem row3808 : state rows 3808=some (⟨23972908518518867023845942,23972908518518867023845943,1⟩:PivotBox.Box) :=
+  (state_advance rows 3792 _ row3792 16).trans (by decide)
+theorem row3824 : state rows 3824=some (⟨12461106602249012717257729,12461106602249012717257730,1⟩:PivotBox.Box) :=
+  (state_advance rows 3808 _ row3808 16).trans (by decide)
+theorem row3840 : state rows 3840=some (⟨11084728777163881012621217,11084728777163881012621218,1⟩:PivotBox.Box) :=
+  (state_advance rows 3824 _ row3824 16).trans (by decide)
+theorem row3856 : state rows 3856=some (⟨9571224100361964150284185,9571224100361964150284186,1⟩:PivotBox.Box) :=
+  (state_advance rows 3840 _ row3840 16).trans (by decide)
+theorem row3872 : state rows 3872=some (⟨23648174343985281766026229,23648174343985281766026230,1⟩:PivotBox.Box) :=
+  (state_advance rows 3856 _ row3856 16).trans (by decide)
+theorem row3888 : state rows 3888=some (⟨19866920803797922620298537,19866920803797922620298538,1⟩:PivotBox.Box) :=
+  (state_advance rows 3872 _ row3872 16).trans (by decide)
+theorem row3904 : state rows 3904=some (⟨24848729462950800516207486,24848729462950800516207487,1⟩:PivotBox.Box) :=
+  (state_advance rows 3888 _ row3888 16).trans (by decide)
+theorem row3920 : state rows 3920=some (⟨20854631413761583902087404,20854631413761583902087405,1⟩:PivotBox.Box) :=
+  (state_advance rows 3904 _ row3904 16).trans (by decide)
+theorem row3936 : state rows 3936=some (⟨13989844638329232256725629,13989844638329232256725630,1⟩:PivotBox.Box) :=
+  (state_advance rows 3920 _ row3920 16).trans (by decide)
+theorem row3952 : state rows 3952=some (⟨3108563765801947337063846,3108563765801947337063847,1⟩:PivotBox.Box) :=
+  (state_advance rows 3936 _ row3936 16).trans (by decide)
+theorem row3968 : state rows 3968=some (⟨4989457441842807339547136,4989457441842807339547137,1⟩:PivotBox.Box) :=
+  (state_advance rows 3952 _ row3952 16).trans (by decide)
+theorem row3984 : state rows 3984=some (⟨9771046511987063820075538,9771046511987063820075539,1⟩:PivotBox.Box) :=
+  (state_advance rows 3968 _ row3968 16).trans (by decide)
+theorem row4000 : state rows 4000=some (⟨21330418580139584893848326,21330418580139584893848327,1⟩:PivotBox.Box) :=
+  (state_advance rows 3984 _ row3984 16).trans (by decide)
+theorem row4016 : state rows 4016=some (⟨16390290095090793058090335,16390290095090793058090336,1⟩:PivotBox.Box) :=
+  (state_advance rows 4000 _ row4000 16).trans (by decide)
+theorem row4032 : state rows 4032=some (⟨21883594534559148207650805,21883594534559148207650806,1⟩:PivotBox.Box) :=
+  (state_advance rows 4016 _ row4016 16).trans (by decide)
+theorem row4048 : state rows 4048=some (⟨4369023878494611902607548,4369023878494611902607549,1⟩:PivotBox.Box) :=
+  (state_advance rows 4032 _ row4032 16).trans (by decide)
+theorem row4064 : state rows 4064=some (⟨14223608815348560504224722,14223608815348560504224723,1⟩:PivotBox.Box) :=
+  (state_advance rows 4048 _ row4048 16).trans (by decide)
+theorem row4080 : state rows 4080=some (⟨9772253772306431912195913,9772253772306431912195914,1⟩:PivotBox.Box) :=
+  (state_advance rows 4064 _ row4064 16).trans (by decide)
+theorem row4095 : state rows 4095=some (⟨15113052193567555507730825,15113052193567555507730826,1⟩:PivotBox.Box) :=
+  (state_advance rows 4080 _ row4080 15).trans (by decide)
+noncomputable def price : ℝ := ((48921289:Int):ℝ)/((67108864:Int):ℝ)
+noncomputable def threshold : ℝ := ((-19801809485734015603310592:Int):ℝ)/((base:ℝ)*((67108864:Int):ℝ))
+noncomputable def H := Pencils.pencil (matrix (fun i : Fin 4096 => task i.val) base)
+  (matrix (fun i : Fin 4096 => cost0 i.val) base) price
+theorem sym : H.IsHermitian := Pencils.symmetric_pencil (matrix_symmetric _ _) (matrix_symmetric _ _) price
+theorem strict_count : (Finset.univ.filter fun k => sym.eigenvalues k<threshold).card=1 :=
+  StreamSturm.pencil_count (n:=4096) task cost0 base 67108864 48921289 (-19801809485734015603310592) (by decide) (by decide) (by decide) row4095
+
+end SpectralMenus.LongPathSplitSite0Lo1

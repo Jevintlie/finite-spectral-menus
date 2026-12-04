@@ -1,0 +1,1301 @@
+name = "spectral_menus"
+version = "0.1.0"
+defaultTargets = ["PaperObjective", "PaperSeparation", "SpectralMenus", "Separation", "Geometry", "Certificates", "AnalyticBranches", "Recorded", "MissingSlope", "Exactness", "Relaxation", "Menus", "Repair", "SiteFaces", "Sharpness", "Matrix2", "Mirror", "Projectors", "Rotation", "SpectralFamily", "Endpoint", "Greedy", "Asymptotic", "Values", "Pencils", "CutoffFace", "TraceInterval", "PhysicalEndpoint", "ActiveDerivatives", "AlgebraicCurve", "AlgebraicRegularity", "BasisEnclosure", "Inertia", "LDL", "DenseBounds", "SturmCheck", "GramProjector", "PivotBox", "PathRecord", "PathTrace", "TimeRatio", "Timing", "DyadicTrace", "PathBases", "PathModel", "PathZero", "PathEnd", "PathWitnessOne", "PathWitnessTwo", "PathDual0Site0", "PathDual0Site1", "PathDual1Site0", "PathDual1Site1", "PathMenu", "Outward", "BandEnclosure", "BandCheck", "SparseStats", "Reuse", "MinimaxCertificate", "Crossings", "PathValue", "PackedBand", "GridData", "GridSite0Hi0", "GridSite0Lo0", "GridSite0Hi1", "GridSite0Lo1", "GridSite1Hi0", "GridSite1Lo0", "GridSite1Hi1", "GridSite1Lo1", "GridValue", "BandWork", "PackedTrace", "GridBases", "ArchiveModel", "OneSided", "GridRates", "GridZeroSite0Lo0", "GridZeroSite0Lo1", "GridZeroSite0Hi0", "GridZeroSite0Hi1", "GridEndSite0Lo0", "GridEndSite0Lo1", "GridEndSite1Lo0", "GridEndSite1Lo1", "GridWSite1Hi0", "GridWSite1Hi1", "GridVSite0Hi0", "GridVSite0Hi1", "GridD00Site0Lo0", "GridD00Site0Lo1", "GridD01Site1Lo0", "GridD01Site1Lo1", "GridD10Site0Lo0", "GridD10Site0Lo1", "GridD11Site1Lo0", "GridD11Site1Lo1", "GridBounds", "Binary64", "MirrorBytes", "RaySites", "MirrorOne", "MirrorFour", "CollisionOne", "ArchiveFamily", "GridMenuLogic", "GridMenu", "TraceDual", "RayTrace", "IntegerDual", "SingleSiteRay", "DenseRay5100K2", "DenseRay5100K4", "DenseRay5101K2", "DenseRay5101K4", "DenseRay5400K2", "DenseRay5400K4", "DenseRay5401K2", "DenseRay5401K4", "PolarNuclear", "RoundedOps", "ExactFrame", "MultiCertificate", "Dense16R4S3Seed5100K2Data", "Dense16R4S3Seed5100K2U0", "Dense16R4S3Seed5100K2U1", "Dense16R4S3Seed5100K2V0", "Dense16R4S3Seed5100K2V1", "Dense16R4S3Seed5100K2V2", "Dense16R4S3Seed5100K2E0S0", "Dense16R4S3Seed5100K2E0S1", "Dense16R4S3Seed5100K2E0S2", "Dense16R4S3Seed5100K2E1S0", "Dense16R4S3Seed5100K2E1S1", "Dense16R4S3Seed5100K2E1S2", "Dense16R4S3Seed5100K2E2S0", "Dense16R4S3Seed5100K2E2S1", "Dense16R4S3Seed5100K2E2S2", "Dense16R4S3Seed5100K2D0S0", "Dense16R4S3Seed5100K2D0S1", "Dense16R4S3Seed5100K2D0S2", "Dense16R4S3Seed5100K2D1S0", "Dense16R4S3Seed5100K2D1S1", "Dense16R4S3Seed5100K2D1S2", "Dense16R4S3Seed5100K2Menu", "ThreeSites", "DigitRows", "DictionaryStats", "PackedProducts", "Diagnostics", "PrimitiveWords", "PrimitiveTests", "SpanIdentity", "SiteDiagnostic", "PrimitiveSite0", "PrimitiveSite1", "PrimitiveSite2", "PrimitiveSite3", "PrimitiveSite4", "PrimitiveSite5", "PrimitiveSite6", "PrimitiveSite7", "PrimitiveSite8", "PrimitiveSite9", "PrimitiveSite10", "PrimitiveSite11", "PrimitiveSite12", "PrimitiveSite13", "PrimitiveSite14", "PrimitiveSite15", "PrimitiveSite16", "PrimitiveSite17", "PathTriBases", "PathTriMenu", "ArchiveShapes", "SoftwareRound", "RoundAgreement", "SoftwareInterval", "SoftwareMatmul", "StreamSturm", "ResidualInertia", "BandFactor", "SparseFrame", "LongPathData", "LongPathSplitSite0Lo0", "LongPathSplitSite0Lo1", "LongPathSplitSite1Lo0", "LongPathSplitSite1Lo1", "LongPathZeroSite0Lo0", "LongPathZeroSite0Lo1", "LongPathEndSite0Lo0", "LongPathEndSite0Lo1", "LongPathEndSite1Lo0", "LongPathEndSite1Lo1", "LongPathZeroSite0Hi0", "LongPathZeroSite0Hi1", "LongPathWitness1Site0Hi0", "LongPathWitness1Site0Hi1", "LongPathWitness2Site1Hi0", "LongPathWitness2Site1Hi1", "LongPathDual0S0Site0Lo0", "LongPathDual0S0Site0Lo1", "LongPathDual0S1Site1Lo0", "LongPathDual0S1Site1Lo1", "LongPathDual1S0Site0Lo0", "LongPathDual1S0Site0Lo1", "LongPathDual1S1Site1Lo0", "LongPathDual1S1Site1Lo1", "LongPathModelData", "LongPathModelE1S0", "LongPathModelE1S1", "LongPathModelE0S0", "LongPathModelE0S1", "LongPathModelE2S0", "LongPathModelE2S1", "LongPathModelV0", "LongPathModelV1", "LongPathModelV2", "LongPathModelD0S0", "LongPathModelD0S1", "LongPathModelD1S0", "LongPathModelD1S1", "LongPathCSRBases", "LongPathCSRU0", "LongPathCSRU1", "LongPathCSRMenu", "LongPathTriBases", "LongPathTriU0", "LongPathTriU1", "LongPathTriMenu", "BGrid128R2Seed6401Data", "BGrid128R2Seed6401U0", "BGrid128R2Seed6401U1", "BGrid128R2Seed6401V0", "BGrid128R2Seed6401V1", "BGrid128R2Seed6401V2", "BGrid128R2Seed6401E0S0Lo0", "BGrid128R2Seed6401E0S0Lo1", "BGrid128R2Seed6401E0S0", "BGrid128R2Seed6401E0S1Lo0", "BGrid128R2Seed6401E0S1Lo1", "BGrid128R2Seed6401E0S1", "BGrid128R2Seed6401E1S0Lo0", "BGrid128R2Seed6401E1S0Lo1", "BGrid128R2Seed6401E1S0", "BGrid128R2Seed6401E1S1Lo0", "BGrid128R2Seed6401E1S1Lo1", "BGrid128R2Seed6401E1S1", "BGrid128R2Seed6401E2S0Lo0", "BGrid128R2Seed6401E2S0Lo1", "BGrid128R2Seed6401E2S0", "BGrid128R2Seed6401E2S1Lo0", "BGrid128R2Seed6401E2S1Lo1", "BGrid128R2Seed6401E2S1", "BGrid128R2Seed6401D0S0Lo0", "BGrid128R2Seed6401D0S0Lo1", "BGrid128R2Seed6401D0S0", "BGrid128R2Seed6401D0S1Lo0", "BGrid128R2Seed6401D0S1Lo1", "BGrid128R2Seed6401D0S1", "BGrid128R2Seed6401D1S0Lo0", "BGrid128R2Seed6401D1S0Lo1", "BGrid128R2Seed6401D1S0", "BGrid128R2Seed6401D1S1Lo0", "BGrid128R2Seed6401D1S1Lo1", "BGrid128R2Seed6401D1S1", "BGrid128R2Seed6401Menu", "BandWords", "ChunkProducts", "IntervalExpr", "VerifierExpressions", "VerifierFormula", "SoftwareRowNorm", "DenseArithmetic", "VerifierMatrices", "DenseExecution", "MatrixExpr", "VerifierMatrixExpressions", "ExtractedMatrices", "VerifierMenu", "SoftwareSigned", "WordSturm", "WordBand", "SoftwareTree", "SparseBranch", "WordSum", "IntegerLDL", "BandTestSums", "BandTestCounts0", "BandTestCounts1", "BandTestCounts2", "BandTestCounts3", "BandTestCounts4", "BandTestCounts5", "BandTestCounts6", "BandTestCounts7", "BandTestCounts8", "BandTestCounts9", "BandTestCounts10", "BandTestCounts11", "BandTestCounts12", "BandTestCounts13", "BandTestCounts14", "BandTestCounts15", "BandTestCounts16", "BandTestCounts17", "BandTestCounts18", "BandTestCounts19", "BandTestCounts20", "BandTestCounts21", "BandTestCounts22", "BandTestCounts23", "BandTestSite0", "BandTestSite1", "BandTestSite2", "BandTestSite3", "BandTestSite4", "BandTestSite5", "BandTestSite6", "BandTestSite7", "BandTestSite8", "BandTestSite9", "BandTestSite10", "BandTestSite11", "BandTestSite12", "BandTestSite13", "BandTestSite14", "BandTestSite15", "BandObjective", "BandEntries", "BandNorm", "SparseObjective", "ControlHistory", "TriObjective", "WordCertificate", "WordLayouts", "DenseSiteAudit", "DensePresetAudit", "DenseMenuAudit", "TriBranchAudit", "BandBranchAudit", "FastRound", "VerifierSturm", "SturmExecution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "SpectralMenus"
+
+[[lean_lib]]
+name = "Separation"
+
+[[lean_lib]]
+name = "Geometry"
+
+[[lean_lib]]
+name = "Certificates"
+
+[[lean_lib]]
+name = "AnalyticBranches"
+
+[[lean_lib]]
+name = "Recorded"
+
+[[lean_lib]]
+name = "MissingSlope"
+
+[[lean_lib]]
+name = "Exactness"
+
+[[lean_lib]]
+name = "Relaxation"
+
+[[lean_lib]]
+name = "Menus"
+
+[[lean_lib]]
+name = "Repair"
+
+[[lean_lib]]
+name = "SiteFaces"
+
+[[lean_lib]]
+name = "Sharpness"
+
+[[lean_lib]]
+name = "Matrix2"
+
+[[lean_lib]]
+name = "Mirror"
+
+[[lean_lib]]
+name = "Projectors"
+
+[[lean_lib]]
+name = "Rotation"
+
+[[lean_lib]]
+name = "SpectralFamily"
+
+[[lean_lib]]
+name = "Endpoint"
+
+[[lean_lib]]
+name = "Greedy"
+
+[[lean_lib]]
+name = "Asymptotic"
+
+[[lean_lib]]
+name = "Values"
+
+[[lean_lib]]
+name = "Pencils"
+
+[[lean_lib]]
+name = "CutoffFace"
+
+[[lean_lib]]
+name = "TraceInterval"
+
+[[lean_lib]]
+name = "PhysicalEndpoint"
+
+[[lean_lib]]
+name = "ActiveDerivatives"
+
+[[lean_lib]]
+name = "AlgebraicCurve"
+
+[[lean_lib]]
+name = "AlgebraicRegularity"
+
+[[lean_lib]]
+name = "BasisEnclosure"
+
+[[lean_lib]]
+name = "Inertia"
+
+[[lean_lib]]
+name = "LDL"
+
+[[lean_lib]]
+name = "DenseBounds"
+
+[[lean_lib]]
+name = "SturmCheck"
+
+[[lean_lib]]
+name = "GramProjector"
+
+[[lean_lib]]
+name = "PivotBox"
+
+[[lean_lib]]
+name = "PathRecord"
+
+[[lean_lib]]
+name = "PathTrace"
+
+[[lean_lib]]
+name = "TimeRatio"
+
+[[lean_lib]]
+name = "Timing"
+
+[[lean_lib]]
+name = "DyadicTrace"
+
+[[lean_lib]]
+name = "PathBases"
+
+[[lean_lib]]
+name = "PathModel"
+
+[[lean_lib]]
+name = "PathZero"
+
+[[lean_lib]]
+name = "PathEnd"
+
+[[lean_lib]]
+name = "PathWitnessOne"
+
+[[lean_lib]]
+name = "PathWitnessTwo"
+
+[[lean_lib]]
+name = "PathDual0Site0"
+
+[[lean_lib]]
+name = "PathDual0Site1"
+
+[[lean_lib]]
+name = "PathDual1Site0"
+
+[[lean_lib]]
+name = "PathDual1Site1"
+
+[[lean_lib]]
+name = "PathMenu"
+
+[[lean_lib]]
+name = "Outward"
+
+[[lean_lib]]
+name = "BandEnclosure"
+
+[[lean_lib]]
+name = "BandCheck"
+
+[[lean_lib]]
+name = "SparseStats"
+
+[[lean_lib]]
+name = "Reuse"
+
+[[lean_lib]]
+name = "MinimaxCertificate"
+
+[[lean_lib]]
+name = "Crossings"
+
+[[lean_lib]]
+name = "PathValue"
+
+[[lean_lib]]
+name = "PackedBand"
+
+[[lean_lib]]
+name = "GridData"
+
+[[lean_lib]]
+name = "GridSite0Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridSite0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridSite0Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridSite0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridSite1Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridSite1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridSite1Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridSite1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridValue"
+
+[[lean_lib]]
+name = "BandWork"
+
+[[lean_lib]]
+name = "PackedTrace"
+
+[[lean_lib]]
+name = "GridBases"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "ArchiveModel"
+
+[[lean_lib]]
+name = "OneSided"
+
+[[lean_lib]]
+name = "GridRates"
+
+[[lean_lib]]
+name = "GridZeroSite0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridZeroSite0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridZeroSite0Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridZeroSite0Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridEndSite0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridEndSite0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridEndSite1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridEndSite1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridWSite1Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridWSite1Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridVSite0Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridVSite0Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD00Site0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD00Site0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD01Site1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD01Site1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD10Site0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD10Site0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD11Site1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridD11Site1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "2"]
+
+[[lean_lib]]
+name = "GridBounds"
+
+[[lean_lib]]
+name = "Binary64"
+
+[[lean_lib]]
+name = "MirrorBytes"
+
+[[lean_lib]]
+name = "RaySites"
+
+[[lean_lib]]
+name = "MirrorOne"
+
+[[lean_lib]]
+name = "MirrorFour"
+
+[[lean_lib]]
+name = "CollisionOne"
+
+[[lean_lib]]
+name = "ArchiveFamily"
+
+[[lean_lib]]
+name = "GridMenuLogic"
+
+[[lean_lib]]
+name = "GridMenu"
+
+[[lean_lib]]
+name = "TraceDual"
+
+[[lean_lib]]
+name = "RayTrace"
+
+[[lean_lib]]
+name = "IntegerDual"
+
+[[lean_lib]]
+name = "SingleSiteRay"
+
+[[lean_lib]]
+name = "DenseRay5100K2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseRay5100K4"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseRay5101K2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseRay5101K4"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseRay5400K2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseRay5400K4"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseRay5401K2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseRay5401K4"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PolarNuclear"
+
+[[lean_lib]]
+name = "RoundedOps"
+
+[[lean_lib]]
+name = "ExactFrame"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "MultiCertificate"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2Data"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2U0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2U1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2V0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2V1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2V2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E0S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E0S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E0S2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E1S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E1S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E1S2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E2S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E2S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2E2S2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2D0S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2D0S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2D0S2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2D1S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2D1S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2D1S2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "Dense16R4S3Seed5100K2Menu"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "ThreeSites"
+
+[[lean_lib]]
+name = "DigitRows"
+
+[[lean_lib]]
+name = "DictionaryStats"
+
+[[lean_lib]]
+name = "PackedProducts"
+
+[[lean_lib]]
+name = "Diagnostics"
+
+[[lean_lib]]
+name = "PrimitiveWords"
+
+[[lean_lib]]
+name = "PrimitiveTests"
+
+[[lean_lib]]
+name = "SpanIdentity"
+
+[[lean_lib]]
+name = "SiteDiagnostic"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite3"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite4"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite5"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite6"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite7"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite8"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite9"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite10"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite11"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite12"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite13"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite14"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite15"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite16"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PrimitiveSite17"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PathTriBases"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PathTriMenu"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "ArchiveShapes"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SoftwareRound"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "RoundAgreement"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SoftwareInterval"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SoftwareMatmul"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "StreamSturm"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "ResidualInertia"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandFactor"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SparseFrame"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathData"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathSplitSite0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathSplitSite0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathSplitSite1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathSplitSite1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathZeroSite0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathZeroSite0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathEndSite0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathEndSite0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathEndSite1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathEndSite1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathZeroSite0Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathZeroSite0Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathWitness1Site0Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathWitness1Site0Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathWitness2Site1Hi0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathWitness2Site1Hi1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual0S0Site0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual0S0Site0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual0S1Site1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual0S1Site1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual1S0Site0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual1S0Site0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual1S1Site1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathDual1S1Site1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelData"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelE1S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelE1S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelE0S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelE0S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelE2S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelE2S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelV0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelV1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelV2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelD0S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelD0S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelD1S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathModelD1S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathCSRBases"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathCSRU0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathCSRU1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathCSRMenu"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathTriBases"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathTriU0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathTriU1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "LongPathTriMenu"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401Data"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401U0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401U1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401V0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401V1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401V2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E0S0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E0S0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E0S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E0S1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E0S1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E0S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E1S0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E1S0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E1S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E1S1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E1S1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E1S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E2S0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E2S0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E2S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E2S1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E2S1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401E2S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D0S0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D0S0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D0S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D0S1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D0S1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D0S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D1S0Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D1S0Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D1S0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D1S1Lo0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D1S1Lo1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401D1S1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BGrid128R2Seed6401Menu"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandWords"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "ChunkProducts"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "IntervalExpr"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "VerifierExpressions"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "VerifierFormula"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SoftwareRowNorm"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseArithmetic"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "VerifierMatrices"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseExecution"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "MatrixExpr"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "VerifierMatrixExpressions"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "ExtractedMatrices"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "VerifierMenu"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SoftwareSigned"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "WordSturm"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "WordBand"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SoftwareTree"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SparseBranch"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "WordSum"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "IntegerLDL"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSums"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts3"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts4"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts5"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts6"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts7"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts8"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts9"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts10"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts11"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts12"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts13"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts14"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts15"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts16"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts17"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts18"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts19"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts20"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts21"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts22"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestCounts23"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite0"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite1"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite2"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite3"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite4"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite5"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite6"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite7"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite8"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite9"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite10"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite11"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite12"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite13"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite14"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandTestSite15"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandObjective"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandEntries"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandNorm"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SparseObjective"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "ControlHistory"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "TriObjective"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "VerifierReductions"
+
+[[lean_lib]]
+name = "WordCertificate"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "WordLayouts"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseSiteAudit"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DensePresetAudit"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "DenseMenuAudit"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "TriBranchAudit"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "BandBranchAudit"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "FastRound"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "VerifierSturm"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "SturmExecution"
+moreLeanArgs = ["-s", "65536", "-j", "1"]
+
+[[lean_lib]]
+name = "PaperObjective"
+
+[[lean_lib]]
+name = "PaperSeparation"

@@ -1,0 +1,33 @@
+open Lean Elab Command
+
+-- Use the declarations serialized by Lean, including private lemmas,
+-- generated auxiliaries and definitions. Share the recursive traversal.
+def auditModules (modules : List Name) : CommandElabM Unit := do
+  let env ← getEnv
+  let allowed := [`propext,`Classical.choice,`Quot.sound]
+  let mut visited : CollectAxioms.State := {}
+  let mut total := 0
+  let mut theoremCount := 0
+  for mod in modules do
+    let some i := env.getModuleIdx? mod | throwError "Missing imported module {mod}"
+    let data := env.header.moduleData[i.toNat]!
+    if data.constants.isEmpty then throwError "Empty proof module {mod}"
+    for c in data.constants do
+      -- The compiler emits unsafe native code helpers alongside logical
+      -- constants in the olean. A safe Lean proof cannot use those helpers.
+      if c.isUnsafe then
+        if (← findDeclarationRangesCore? c.name).isSome then
+          throwError "Source-level unsafe declaration in {mod}: {c.name}"
+        continue
+      total := total+1
+      if c matches .thmInfo _ then theoremCount := theoremCount+1
+      let (_, state) := ((CollectAxioms.collect c.name).run env).run visited
+      if state.axioms.size != visited.axioms.size then
+        for ax in state.axioms do
+          unless allowed.contains ax do throwError "Unexpected axiom {ax} in {mod} declaration {c.name}"
+      visited := state
+  if theoremCount==0 then throwError "No theorem declarations"
+  let result := Json.mkObj [
+    ("modules",toJson modules.length),("kernel_declarations",toJson total),
+    ("kernel_theorems",toJson theoremCount),("axioms",toJson (visited.axioms.map toString))]
+  liftIO <| IO.println ("AUDIT " ++ result.compress)
