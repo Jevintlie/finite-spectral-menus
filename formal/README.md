@@ -1,6 +1,6 @@
 # Lean companion for Finite Menus of Spectral Subspaces
 
-The proofs accompany [release 1.1.0](https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.1.0). Use Lean 4.19.0 and the mathlib revision pinned in `lake-manifest.json`.
+The proofs accompany [release 1.1.1](https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.1.1). Use Lean 4.19.0 and the mathlib revision pinned in `lake-manifest.json`.
 
 ## Reproduce
 

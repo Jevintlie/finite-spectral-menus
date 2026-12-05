@@ -17,22 +17,27 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-A designer chooses $K$ rank-$r$ subspaces before observing a scalar resource
-price, then uses the cheapest available preset. We study the worst-case
-additive regret relative to choosing a fresh subspace at each price.
-We give a necessary and sufficient condition for the scalar convex
-relaxation to give the optimal one-preset regret on every price subinterval:
-the slopes of actual optimal presets must fill the superdifferential at
-each interior price. The condition holds at a single site. For each fixed
-spectral instance, only finitely many prices can fail it. If there are $q$
-such prices, at most $\min(K,q)$ extra globally price-optimal presets match
-a relaxed $K$-menu's regret. A second result gives a solver-independent
-certificate for a computed menu: a partition bounds its regret everywhere,
-and an ordered set of prices bounds the improvement possible with any menu
-of the same size. Outward interval arithmetic and Lean~4 proofs check the
-bounds for 76 archived certificate records on synthetic dense and sparse
-instances, including banded grids of dimension 4096.
-
+A designer chooses $K$ rank-$r$ subspaces before observing a scalar resource price,
+then selects the cheapest preset. With a shared quadratic reward and site-dependent
+quadratic resource costs, we minimize worst-case additive regret relative to fully
+adaptive subspace selection. Models with identical adaptive value functions can have
+different optimal finite-menu regrets. Allowing convex combinations of preset cost
+lines can reduce optimal regret. The realizable optimum is at most twice the
+convexified optimum, and this factor is sharp. The relaxation preserves optimal
+one-preset regret on every price subinterval if and only if, at each interior price,
+the slopes of presets optimal there fill the superdifferential of the adaptive value
+function. Under this condition, exactness extends to every menu budget. The condition
+holds at a single site and fails at only finitely many prices in each fixed spectral
+instance. If $q$ prices fail the condition, at most $K+\min(K,q)$ globally
+price-optimal presets suffice to match or improve upon a relaxed $K$-menu's regret.
+Solver-independent certificates bound a menu's worst-case regret over the full price
+interval and limit how much any competing menu of the same size could improve on it.
+On a synthetic 128-dimensional, two-site instance, a computed pair has worst-case
+regret within $0.006\%$ of the two-preset optimum. Across 20 synthetic dense
+benchmark configurations, the menu solver using cached slope bisection achieved a
+median $1.37\times$ speedup over the hybrid Brent baseline. Outward interval
+arithmetic and Lean~4 proofs certify absolute optimality gaps below
+$1.01\times10^{-5}$ for all 14 archived sparse grid menus through dimension 4096.
 \end{abstract}
 \noindent\textbf{Keywords:} minimax regret; spectral optimization; finite
 adaptability; subspace menus; interval verification.
@@ -444,9 +449,9 @@ uniform bit-complexity estimate.
 
 \section*{Statements and declarations}
 \paragraph{Data and code availability.}
-Release 1.1.0 contains the manuscript, Lean proofs, numerical code, frozen
+Release 1.1.1 contains the manuscript, Lean proofs, numerical code, frozen
 protocols, and input data needed to check the reported bounds:
-\url{https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.1.0}.
+\url{https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.1.1}.
 
 \paragraph{Formal verification.}
 The accompanying proofs, checked with Lean 4.19.0, start with the input
