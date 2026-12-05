@@ -57,7 +57,7 @@ This reruns the 72 fresh-seed confirmation timings, seven descriptive
 scaling solves, independent spectral checks, and eight certificate
 generation/replay cases. Do not run competing numerical jobs during timings.
 Read `SPARSE_CONFIRMATION_V2_PROTOCOL.md`, `SPARSE_SCALING_PROTOCOL.md`, and
-`SPARSE_VERIFICATION.md` for the design and the distinction between numerical
+the sparse verification appendix in [the manuscript](manuscript/main.pdf) for the design and the distinction between numerical
 checks, dense outward certificates, and tridiagonal outward certificates.
 The stopped v1 attempt (18 runs, six failures) and its source snapshot are
 retained; it is not silently rerun using the repaired code. Generate manuscript
@@ -68,7 +68,7 @@ grid certificates. Existing witnesses can be replayed directly with
 `python check_banded_certificates_v2.py --workers 6`; lower the worker count
 to reduce simultaneous CPU/memory use. `python make_banded_assets.py`
 regenerates the associated manuscript text/table. See
-`BANDED_VERIFICATION.md` and `BANDED_VERIFICATION_V2_PROTOCOL.md` for the
+[the banded protocol](BANDED_VERIFICATION_PROTOCOL.md) and [the revised protocol](BANDED_VERIFICATION_V2_PROTOCOL.md) for the
 additional directed-Decimal arithmetic contract and retained failed attempt.
 
 Additional development scripts (`screen.py`, `check_reuse.py`,

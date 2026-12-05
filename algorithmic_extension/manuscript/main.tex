@@ -13,77 +13,61 @@
 \title{Finite Menus of Spectral Subspaces:\\Realizability and the Cost of Convexification}
 \input{author_info}
 \author{\AuthorName\\{\AuthorAffiliation}\\{\small\CorrespondingEmail}}
-\date{4 December 2026}
+\date{5 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study fixed menus of rank-$r$ orthogonal subspaces under a shared
-quadratic reward and multiple quadratic resource costs, with worst-case
-additive regret over a compact scalar-price interval. The fully adaptive
-value curve determines a convexified menu problem but can conceal different
-realizable optima. We characterize exactly when this relaxation is valid
-on every price subinterval: the slopes of actual optimal presets must fill
-the superdifferential interval at every interior price. For spectral menus,
-this becomes a union-of-intervals test on active cutoff eigenspaces and
-always holds for a single site. If $q$ prices fail the criterion, every
-relaxed $K$-menu admits a replacement by at most $K+\min(K,q)$ globally
-price-optimal presets at no greater regret. Analytic eigenvalue
-parameterization makes $q$ finite for each fixed spectral instance.
-The resulting additive cardinality bound transfers any separately
-established positive power-law asymptotic. Sharp spectral examples also
-realize the factor-two comparison supplied by endpoint scalarization.
-We combine established two-criterion spectral optimization and interval
-covering with reusable bounds and solver-independent outward verification.
-Synthetic dense and sparse experiments demonstrate construction and
-continuous-price certification, including banded instances of dimension
-4096, while documenting regimes where specialized or dense methods are
-faster. The contribution is the realizability criterion, its spectral
-characterization, and the exceptional-price refinement of finite-menu repair.
+A designer chooses $K$ rank-$r$ subspaces before observing a scalar resource
+price, then uses the cheapest available preset. We study the worst-case
+additive regret relative to choosing a fresh subspace at each price.
+We give a necessary and sufficient condition for the scalar convex
+relaxation to give the optimal one-preset regret on every price subinterval:
+the slopes of actual optimal presets must fill the superdifferential at
+each interior price. The condition holds at a single site. For each fixed
+spectral instance, only finitely many prices can fail it. If there are $q$
+such prices, at most $\min(K,q)$ extra globally price-optimal presets match
+a relaxed $K$-menu's regret. A second result gives a solver-independent
+certificate for a computed menu: a partition bounds its regret everywhere,
+and an ordered set of prices bounds the improvement possible with any menu
+of the same size. Outward interval arithmetic and Lean~4 proofs check the
+bounds for 76 archived certificate records on synthetic dense and sparse
+instances, including banded grids of dimension 4096.
+
 \end{abstract}
 \noindent\textbf{Keywords:} minimax regret; spectral optimization; finite
 adaptability; subspace menus; interval verification.
 
 \section{Introduction}
-Suppose a device can store two measurement subspaces. Its designer chooses
-both before the resource price is known. Once the price is known, the
-operator can use either stored subspace. How much does the designer give
-up compared with a device that can choose any subspace at that price?
-We measure this loss at the price where the menu fares worst, including
-prices between sampled design points. We consider a quadratic
-model in which a preset is an orthogonal subspace, the task reward is shared
-across sites, and the resource cost depends on both the site and the subspace.
-The price is a single nonnegative scalar. These assumptions give an
-especially useful interval geometry without making the collection of
-realizable preset lines convex across sites.
+Suppose an operator can choose between two approved measurement
+subspaces after learning the resource price. Which two should the designer
+approve beforehand? Even knowing the best cost at every possible price
+can leave this question open: two spectral models with exactly the same
+adaptive cost curve have best one-preset losses of $1/2$ and $3/4$
+(Proposition~\ref{prop:separation}).
 
-This paper studies what is lost by replacing realizable presets with scalar
-approximating lines. A family with an unchanged adaptive curve has a
-continuum of different one-preset losses. More generally, missing slopes
-on globally optimal faces exactly characterize failure of the scalar
-relaxation on some subinterval. Those exceptional prices also bound the
-extra number of globally price-optimal presets needed to match a relaxed
-menu. This makes the distinction quantitative at finite budgets and shows
-why it disappears from positive power-law leading asymptotics.
+This is continuous-decision $K$-adaptability over the Grassmannian.
+Before observing a scalar price $p\in[0,B]$, the designer commits to $K$
+rank-$r$ projectors. After observing $p$, the operator selects a projector
+from the menu and a site. Each site assigns its own quadratic resource
+cost to the projector and all sites share a task reward.
+The benchmark can reoptimize the projector at each price.
+Robust policy-count bounds use finite convex representations
+\cite{hanasusanto2015,buchheim2017}; the nonlinear-objective bound in
+\cite{kurtz2026} assumes concavity in the uncertain parameter. Here a
+preset's regret is convex in price, and the set of realizable affine costs
+can be nonconvex. The relevant question is which slopes of the adaptive
+curve correspond to actual subspaces.
 
-We also provide an end-to-end construction for the model. The endpoint
-subproblem is a known two-objective trace minimax problem; its solution uses
-scalar eigenvalue optimization and recovery inside a possible tied
-eigenspace. We use it within exact-real greedy interval covering, accelerate
-the repeated endpoint queries through reusable bounds, and attach
-solver-independent finite upper and lower witnesses to computed menus.
-An explicit separation shows why the scalar fully adaptive curve alone
-does not encode which finite menus can be realized.
-
-The main structural results are the sharp model realizations in
-Theorem~\ref{thm:factor}, the exactness criterion in
-Theorem~\ref{thm:exactness}, and the finite additional-preset bound in
-Theorem~\ref{thm:repair}. Their ingredients include standard weighted
-scalarization, exposed faces, and interval covering. A reuse implementation
-and independently replayable continuous-price bounds complement this theory.
-We do not claim a new two-criterion
-duality theorem, interval greedy rule, eigenvalue-verification principle,
-or worst-case bit-complexity bound. We also do not claim a validated physical
-application: resource matrices in the experiments are synthetic.
+We give two answers that a designer can use. First,
+Theorem~\ref{thm:exactness} characterizes when convexification preserves
+the optimal one-preset regret on every subinterval. Under this condition
+all finite menu budgets have the relaxed value. Missing optimal slopes explain
+both the sharp factor-two loss and the extra presets needed for repair
+(Theorems~\ref{thm:factor} and~\ref{thm:repair}). Second,
+Proposition~\ref{prop:certificate} gives independently checkable upper
+and lower bounds. The upper bound controls the regret of the selected menu at every
+price. The lower bound limits how much \emph{any} menu of the same size
+could improve on it. Section~2 works through one archived certificate.
 
 \paragraph{Relation to existing methods.}
 Regret-minimizing representative sets are established for finite databases,
@@ -92,18 +76,7 @@ methods~\cite{cao2017}. Succinct convex Pareto approximation already distinguish
 representatives from convexified points and identifies losses from
 restricting the representatives~\cite{diakonikolas2008,diakonikolas2011}. Our candidate set
 is an implicit continuum of rank projectors with site-dependent costs,
-and the loss is additive over a specified price interval. Neither the
-finite-menu objective nor the use of interval covering is claimed to
-originate here.
-
-Policy-count bounds in robust optimization also use finite convex
-representations~\cite{hanasusanto2015,buchheim2017}. Recent bounds for
-nonlinear objectives require concavity in the uncertain parameter
-\cite{kurtz2026}, whereas our regret is convex in price. Thus those
-dimension-based exactness bounds do not directly apply. Our bound instead
-compares a relaxed finite menu with a realizable finite menu at the same
-regret tolerance. Appendix~\ref{app:comparison} details this distinction
-and the limits of the contribution relative to convex Pareto approximation.
+and the loss is additive over a specified price interval. Appendix~\ref{app:comparison} compares the approximation criteria and policy-count bounds.
 
 Tantipongpipat et al.~\cite{tantipongpipat2019} establish exact polynomial-time
 results for two-criterion dimensionality reduction. Shen et al.~\cite{shen2026}
@@ -163,7 +136,29 @@ $\forall p\in[0,B]\ \exists i:\ J(P_i,p)\le F(p)+\varepsilon$.
 Allowing a fresh projector after each price gives zero regret, since a
 minimizer defining $F(p)$ is then available at that price.
 Repeating a projector permits fewer than $K$ distinct presets.
-Each entry stores a whole subspace of dimension $r$.
+Here $K$ counts admissible operating configurations. A rank-$Kr$ span
+may contain the menu subspaces, but allowing an arbitrary rank-$r$
+projection within that span after observing the price enlarges the
+decision set. A storage constraint alone does not impose this model.
+
+\paragraph{A two-preset certificate.}
+Consider the archived two-site grid with $n=128$, $r=2$, $K=2$,
+seed 6400 and $B=2$. For its saved menu $Q$, rounding the certified
+bounds outwards gives
+\[
+       0.17182538 < E_2 \le E(Q) \le 0.17183539 .
+\]
+The upper witness assigns one preset to each of two segments meeting
+at price $0.56047726$ (rounded). Convexity bounds each preset's regret
+throughout its assigned segment from the two endpoint checks.
+For the lower witness use three prices, approximately $0$, $0.56045921$,
+and $1.99989734$. At the lower tolerance no preset can serve adjacent
+witnesses. Since each preset's acceptable prices form an interval, two
+presets cannot cover all three. Thus even the best replacement pair
+could improve the saved menu's worst-case regret by less than
+$0.00001001$ in objective units. Proposition~\ref{prop:certificate}
+gives the general argument. The verifier uses the stored prices at full
+precision.
 
 For $0\le a<b\le B$, write
 \[
@@ -330,26 +325,7 @@ Saved-witness verification uses $O(Kmn^3)$ dense arithmetic operations,
 independently of the number of outer search queries. Its constants include
 explicit interval products; verification is timed separately from optimization.
 
-\section{Reuse and independently checkable bounds}
-The outer construction produces many related endpoint queries. A stored
-site-preset line $\alpha+pc_L$ bounds $e_L(a,b)$ from above by
-\begin{equation}
- \max\{\alpha+ac_L-F(a),\alpha+bc_L-F(b)\}.                 \label{eq:cachedprimal}
-\end{equation}
-A stored value $F_L(q)$ gives a lower bound
-$F_L(q)-F(a)-(q-a)s$ whenever $q\in[a,b]$. Minimizing the cached primal
-bounds and maximizing eligible dual bounds can settle a feasibility query
-without a new eigendecomposition.
-
-A minimizing preset at $q$ also gives a supergradient $c_L$ of $F_L$.
-If $c_L>s$, the supergradient inequality rules out scalar maximizers strictly
-to the left of $q$; if $c_L<s$, it rules out those strictly to its right.
-The cache therefore brackets subsequent scalar searches. These are standard
-supporting-line principles. We compare slope bisection with Brent both
-without this reuse and with increasingly complete reuse. Inverted numerical
-brackets are discarded. Full eigensystems use a bounded cache of about
-32 MiB; supported basis records require additional memory, which is reported.
-
+\section{Certifying a menu and reusing spectral bounds}
 \begin{proposition}\label{prop:certificate}
 Suppose $K$ presets and a contiguous partition of $[0,B]$ have endpoint
 regret at most $U$, assigning one preset to each segment. Suppose also that
@@ -384,17 +360,35 @@ maximum regret. Between crossings the lowest line is fixed and its regret
 is convex. The interval verifier avoids the need to certify those computed
 crossings by checking the saved covering segments instead.
 
+\paragraph{Reuse during construction.}
+The outer construction produces many related endpoint queries. A stored
+site-preset line $\alpha+pc_L$ bounds $e_L(a,b)$ from above by
+\begin{equation}
+ \max\{\alpha+ac_L-F(a),\alpha+bc_L-F(b)\}.                 \label{eq:cachedprimal}
+\end{equation}
+A stored value $F_L(q)$ gives a lower bound
+$F_L(q)-F(a)-(q-a)s$ whenever $q\in[a,b]$. Minimizing the cached primal
+bounds and maximizing eligible dual bounds can settle a feasibility query
+without a new eigendecomposition.
+
+A minimizing preset at $q$ also gives a supergradient $c_L$ of $F_L$.
+If $c_L>s$, the supergradient inequality rules out scalar maximizers strictly
+to the left of $q$; if $c_L<s$, it rules out those strictly to its right.
+The cache therefore brackets subsequent scalar searches. These are standard
+supporting-line principles. We compare slope bisection with Brent both
+without this reuse and with increasingly complete reuse. Inverted numerical
+brackets are discarded. Full eigensystems use a bounded cache of about
+32 MiB; supported basis records require additional memory, which is reported.
+
 \section{Computational evidence in brief}\label{sec:evidence}
-The experiments test the construction and its certificates; they do not
-establish the structural theorems or a physical resource model.
+The experiments use synthetic inputs to compare menu construction and to test whether independent verification closes the optimality gap.
 Appendix~\ref{app:experiments} retains the protocols, all comparison tables,
 stress cases, and failed development attempts. The original three dense
 studies contain 402 timed runs and 134 saved-menu checks. Against hybrid
 Brent with the same cached primal/dual decisions, the median ratio of
 reference time to reuse time is $1.367$ across 20 declared cells; its range
 is $[1.255,1.866]$. Specialized two-dimensional formulas are faster than
-the general construction. These are implementation comparisons, not a
-new worst-case complexity result.
+the general construction.
 
 The dense studies and dictionary references include 54 independently
 replayed global certificate artifacts of width at most $1.000001\times10^{-5}$, counting repeated
@@ -411,45 +405,48 @@ gaps below $1.01\times10^{-5}$. Four of those grids also have earlier
 dense certificates: these counts describe artifacts, not additional
 independent instances. Banded verification exploits limited bandwidth,
 rejects unresolved pivots, and is timed separately from optimization.
-No performance claim for arbitrary sparse matrices or GPU execution is made.
+Two failures identify different numerical limits. In construction, price
+bisection stalled at an avoided crossing; rotating adjacent cutoff vectors
+recovered a feasible candidate. In verification, wide eigenvalue enclosures
+prevented exclusion for a rank-eight grid witness; directed 50-digit decimal retries
+resolved ambiguous inertia counts. The Lean replay checks the resulting
+certificate inequalities.
 
 \section{Scope and conclusions}
-Knowing the best cost at every price still leaves a design question open:
-which subspaces should the device store? In Proposition~\ref{prop:separation},
-even complete knowledge of the common curve cannot distinguish a
-one-preset regret of $1/2$ from one of $3/4$. The active-face test explains
-when the curve suffices. If the available optimal slopes fill the interval
-between their extremes at every interior price, the relaxation is exact on
-every subinterval. This holds at a single site. With multiple sites,
-missing slopes can allow realizable regret to approach twice the relaxed
-optimum. For a fixed spectral instance the gaps occur at finitely many
-prices. If there are $q$ such prices, at most $\min(K,q)$ extra presets
-suffice to match a relaxed $K$-menu. This also preserves the leading term
-whenever a positive power law has been established for the relaxed problem.
-Repeated endpoint queries benefit from reuse on the reported dense families,
-although the advantage narrows against a fully warmed Brent reference and
-reverses against specialized two-dimensional formulas.
+Two distinct design questions have different answers. The active-slope
+criterion decides whether convexifying the feasible lines preserves
+optimal one-preset regret on every price subinterval. The partition and price
+witnesses decide how close a particular saved menu is to the global
+optimum, including at prices the optimizer never sampled.
 
-The sparse extension tests partial eigensolves at matched accuracy and
-extends independent outward verification to banded inputs. Its scope
-is specific graph-plus-diagonal families; it does not establish performance
-for arbitrary sparse matrices, very large dimensions, many resource
-parameters, site-dependent task rewards, negative prices, or externally
-measured resource models. Verified grid bounds exploit their bandwidth;
-arbitrary sparse graphs may have excessive fill or inconclusive pivots.
-Additional basis storage
-can grow even when the spectrum cache is bounded. Numerical convergence
-near spectral collisions is not a bit-complexity guarantee. The central contribution is consequently a structural characterization
-of convexification for finite spectral menus, supported by a construction
-with checkable solutions. The extra-preset count is instance-dependent;
-neither an efficient exact enumeration of exceptional prices nor a uniform
-small bound on their number is supplied.
+The distinction matters when the common task reward is relaxed.
+Take $n=2$, $r=1$, $B=1$, zero overheads, and
+\[
+ A_1=\diag(2,2),\quad C_1=\diag(2,1),\qquad
+ A_2=\diag(1,2),\quad C_2=\diag(0,1).
+\]
+Writing $t=P_{11}\in[0,1]$, the two site costs are
+$-2+p(1+t)$ and $-2+t+p(1-t)$. Both are at least $-2+p$ on
+$[0,1]$, with equality for $t=0$. For $t=1$ the cheaper site's regret
+is therefore $\min(p,1-p)$. It vanishes at both endpoints and equals
+$1/2$ at the midpoint. Endpoint checks alone would certify the wrong
+answer in this extension.
+
+For fixed shared-reward data, the extra-preset budget is bounded by
+$q$ independently of the desired accuracy. At small $K$ the guarantee
+can still require doubling. The computational evidence concerns synthetic
+dense, path, and grid families. Solver reuse improves the reported dense
+timings against hybrid Brent, while specialized formulas win in two
+dimensions. Banded verification exploits limited bandwidth; general sparse
+graphs can introduce excessive fill. Around spectral collisions, a
+successful instance certificate establishes the reported bound without a
+uniform bit-complexity estimate.
 
 \section*{Statements and declarations}
 \paragraph{Data and code availability.}
-Release 1.0.0 contains the manuscript, Lean proofs, numerical code, frozen
+Release 1.1.0 contains the manuscript, Lean proofs, numerical code, frozen
 protocols, and input data needed to check the reported bounds:
-\url{https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.0.0}.
+\url{https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.1.0}.
 
 \paragraph{Formal verification.}
 The accompanying proofs, checked with Lean 4.19.0, start with the input
@@ -459,6 +456,8 @@ the resulting $E_K$ equals the formal optimizer's value, that a fixed menu
 attains it, and that choosing a fresh projector at each price gives zero.
 The module \texttt{PaperSeparation} applies this same definition to the
 matrices in Proposition~\ref{prop:separation} and obtains $1/2$ and $3/4$.
+The modules \texttt{StructuredMenus} and \texttt{SiteDependentExample}
+prove the common-basis gap count and the site-dependent endpoint counterexample.
 The Lean proofs also cover the factor-two inequality, the finite
 exceptional-price repair bound, and the greedy covering criterion. For the
 1,024- and 4,096-row paths with seed 6300, it proves the reported minimax brackets

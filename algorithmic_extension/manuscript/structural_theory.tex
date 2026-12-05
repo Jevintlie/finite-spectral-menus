@@ -246,9 +246,24 @@ Every pair then has finitely many zeros of its difference on the compact
 interval $[0,B]$. Outside their finite union, the minimizing analytic
 function is locally fixed, so $F$ is differentiable. A slope gap
 requires nondifferentiability by \eqref{eq:slopeset}, proving finiteness.
-No polynomial bound on $q$, or efficient exact enumeration of it, is
-asserted.
 \end{proof}
+
+\paragraph{A count in a common eigenbasis.}
+If $A,C_1,\ldots,C_m$ are simultaneously orthogonally diagonalizable,
+then $q\le\binom nr-1$. To see why, fix a site and a price. The diagonal
+entries of a rank-$r$ projector in the common basis lie in $[0,1]$ and
+sum to $r$. The least trace of the diagonal pencil is attained by putting
+unit weight on its $r$ smallest entries. Thus a coordinate projector is
+optimal at each price, including ties. For coordinate set $I$ write
+$\alpha_I$ for its negative reward and $c_{L,I}$ for its site cost
+including overhead. Since $p\ge0$, minimizing over sites gives the
+single line $\alpha_I+p\min_L c_{L,I}$ for each $I$. Hence $F$ is the
+lower envelope of at most $\binom nr$ lines. Each line is minimizing on
+an interval, so there are at most $\binom nr-1$ interior corners.
+Where $F$ is affine in a neighborhood, every active preset has that
+slope; hence every gap is a corner. The converse can fail when other
+optimal projectors fill the slopes at a corner. The count is independent
+of the number of sites and can still exceed the menu budget.
 
 Let $N_{\rm rel}(\epsilon)$, $N(\epsilon)$, and
 $N_{\mathcal G}(\epsilon)$ be the least menu sizes at tolerance
@@ -258,7 +273,9 @@ $\epsilon>0$ in the three families. They are finite, and
  \le N_{\rm rel}(\epsilon)+\min\{N_{\rm rel}(\epsilon),q\}.
 \end{equation}
 Thus the extra supported-menu budget is bounded independently of the
-requested accuracy for each fixed spectral instance. The bound counts
+requested accuracy for each fixed spectral instance. When $q\ge K$,
+\eqref{eq:repair} gives the general doubling guarantee; the experiments
+do not estimate $q$ for the benchmark families. The bound counts
 exceptional prices, rather than the number of missing slope intervals
 at one price. It can be conservative: different repairs may reuse a
 preset. Some overhead is necessary: the family in \eqref{eq:kappa}

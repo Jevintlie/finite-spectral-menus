@@ -1,6 +1,6 @@
 # Lean companion for Finite Menus of Spectral Subspaces
 
-The proofs accompany [release 1.0.0](https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.0.0). Use Lean 4.19.0 and the mathlib revision pinned in `lake-manifest.json`.
+The proofs accompany [release 1.1.0](https://github.com/Jevintlie/finite-spectral-menus/releases/tag/v1.1.0). Use Lean 4.19.0 and the mathlib revision pinned in `lake-manifest.json`.
 
 ## Reproduce
 
@@ -26,6 +26,8 @@ Start with the decision order and the two matrix examples in the [manuscript](..
 | Do the definitions agree at the optimum? | `menuLoss_eq` and `bestMenu_eq` identify the two objectives. `bestMenu_attained` supplies an attaining menu. |
 | Which families appear in the bound? | `relaxed_iff_convexHull` identifies finite line mixtures with Mathlib's convex hull of coefficient pairs. `globallyOptimal_iff` includes every projector attaining the adaptive cost at some price. `factor_two` places the matrix-defined optimum between the two comparison values. |
 | Can identical adaptive curves hide a different cost of commitment? | `PaperSeparation.matrix_separation` proves the shared curve and the exact one-entry regrets of 1/2 and 3/4 from the two sets of matrices. |
+| How many slope-gap prices can a common eigenbasis produce? | [StructuredMenus.lean](StructuredMenus.lean) proves the physical gap count plus one is at most the number of coordinate rank subsets, using an attaining finite dictionary. |
+| Why does the shared reward matter? | [SiteDependentExample.lean](SiteDependentExample.lean) computes the adaptive value from two diagonal site models and exhibits endpoint regrets of zero and midpoint regret of one half. |
 
 Read [PaperObjective.lean](PaperObjective.lean) and [PaperSeparation.lean](PaperSeparation.lean) together.
 From this directory, `lake build PaperObjective PaperSeparation` checks just these targets and their dependencies.
